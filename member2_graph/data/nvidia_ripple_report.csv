@@ -1,0 +1,103 @@
+affected_company,company_id,ripple_level
+Akamai Technologies,akam,1
+Amazon,amzn,1
+CoreWeave,crwv,1
+Dell Technologies,dell,1
+General Motors,gm,1
+Alphabet,googl,1
+HPE,hpe,1
+HP,hpq,1
+IBM,ibm,1
+Intuitive Surgical,isrg,1
+Lucid Group,lcid,1
+Medtronic,mdt,1
+Meta Platforms,meta,1
+Mercury Systems,mrcy,1
+Microsoft,msft,1
+Oracle,orcl,1
+Teradata,tdc,1
+Tesla,tsla,1
+Comcast,cmcsa,2
+Autodesk,adsk,2
+Booz Allen Hamilton,bah,2
+Capital One,cof,2
+Salesforce,crm,2
+CrowdStrike,crwd,2
+Datadog,ddog,2
+Duolingo,duol,2
+Elastic,estc,2
+Fortinet,ftnt,2
+GoDaddy,gddy,2
+Intuit,intu,2
+Leidos,ldos,2
+MongoDB,mdb,2
+Nasdaq,ndaq,2
+Palantir,pltr,2
+PTC,ptc,2
+Reddit,rddt,2
+Roper Technologies,rop,2
+Rapid7,rpd,2
+SentinelOne,s,2
+SailPoint,sail,2
+Snowflake,snow,2
+Tenable,tenb,2
+Twilio,twlo,2
+Tyler Technologies,tyl,2
+Veeva Systems,veev,2
+Workday,wday,2
+CDW,cdw,2
+Adobe,adbe,2
+AppLovin,app,2
+AutoZone,azo,2
+CME Group,cme,2
+Quest Diagnostics,dgx,2
+Equifax,efx,2
+Ford Motor,f,2
+FactSet,fds,2
+Genuine Parts,gpc,2
+HCA Healthcare,hca,2
+Humana,hum,2
+Motorola Solutions,msi,2
+Palo Alto Networks,panw,2
+Kyndryl,kd,2
+L3Harris,lhx,2
+Lockheed Martin,lmt,2
+Northrop Grumman,noc,2
+RTX,rtx,2
+Accenture,acn,2
+Axon Enterprise,axon,2
+Cognizant,ctsh,2
+Commvault Systems,cvlt,2
+Moody’s,mco,2
+ServiceNow,now,2
+Rockwell Automation,rok,2
+Varonis Systems,vrns,2
+Universal Health Services,uhs,2
+PG&E,pcg,2
+Rivian Automotive,rivn,2
+Sunrun,run,2
+nCino,ncno,3
+Huntington Ingalls Industries,hii,3
+Goldman Sachs,gs,3
+Robinhood,hood,3
+Cleveland-Cliffs,clf,3
+BioMarin Pharmaceutical,bmrn,3
+Eli Lilly,lly,3
+Interactive Brokers,ibkr,3
+Boeing,boeing,3
+KeyCorp,key,4
+Truist Financial,tfc,4
+Zions Bancorporation,zion,4
+General Dynamics,gd,4
+Cboe Global Markets,cboe,4
+Cardinal Health,cah,4
+Cencora,cor,4
+McKesson,mck,4
+FedEx,fdx,4
+United Parcel Service,ups,4
+CVS Health,cvs,5
+The Cigna Group,ci,5
+FedEx Freight,fdxf,5
+Thermo Fisher Scientific,tmo,5
+Broadridge,br,5
+Revvity,rvty,5

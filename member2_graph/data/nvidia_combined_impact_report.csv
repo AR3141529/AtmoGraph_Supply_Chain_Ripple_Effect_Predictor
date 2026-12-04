@@ -1,0 +1,110 @@
+direction,company_name,company_id,ripple_level
+DOWNSTREAM,Akamai Technologies,akam,1
+DOWNSTREAM,Alphabet,googl,1
+DOWNSTREAM,Amazon,amzn,1
+DOWNSTREAM,CoreWeave,crwv,1
+DOWNSTREAM,Dell Technologies,dell,1
+DOWNSTREAM,General Motors,gm,1
+DOWNSTREAM,HP,hpq,1
+DOWNSTREAM,HPE,hpe,1
+DOWNSTREAM,IBM,ibm,1
+DOWNSTREAM,Intuitive Surgical,isrg,1
+DOWNSTREAM,Lucid Group,lcid,1
+DOWNSTREAM,Medtronic,mdt,1
+DOWNSTREAM,Mercury Systems,mrcy,1
+DOWNSTREAM,Meta Platforms,meta,1
+DOWNSTREAM,Microsoft,msft,1
+DOWNSTREAM,Oracle,orcl,1
+DOWNSTREAM,Teradata,tdc,1
+DOWNSTREAM,Tesla,tsla,1
+DOWNSTREAM,Accenture,acn,2
+DOWNSTREAM,Adobe,adbe,2
+DOWNSTREAM,AppLovin,app,2
+DOWNSTREAM,AutoZone,azo,2
+DOWNSTREAM,Autodesk,adsk,2
+DOWNSTREAM,Axon Enterprise,axon,2
+DOWNSTREAM,Booz Allen Hamilton,bah,2
+DOWNSTREAM,CDW,cdw,2
+DOWNSTREAM,CME Group,cme,2
+DOWNSTREAM,Capital One,cof,2
+DOWNSTREAM,Cognizant,ctsh,2
+DOWNSTREAM,Comcast,cmcsa,2
+DOWNSTREAM,Commvault Systems,cvlt,2
+DOWNSTREAM,CrowdStrike,crwd,2
+DOWNSTREAM,Datadog,ddog,2
+DOWNSTREAM,Duolingo,duol,2
+DOWNSTREAM,Elastic,estc,2
+DOWNSTREAM,Equifax,efx,2
+DOWNSTREAM,FactSet,fds,2
+DOWNSTREAM,Ford Motor,f,2
+DOWNSTREAM,Fortinet,ftnt,2
+DOWNSTREAM,Genuine Parts,gpc,2
+DOWNSTREAM,GoDaddy,gddy,2
+DOWNSTREAM,HCA Healthcare,hca,2
+DOWNSTREAM,Humana,hum,2
+DOWNSTREAM,Intuit,intu,2
+DOWNSTREAM,Kyndryl,kd,2
+DOWNSTREAM,L3Harris,lhx,2
+DOWNSTREAM,Leidos,ldos,2
+DOWNSTREAM,Lockheed Martin,lmt,2
+DOWNSTREAM,MongoDB,mdb,2
+DOWNSTREAM,Moody’s,mco,2
+DOWNSTREAM,Motorola Solutions,msi,2
+DOWNSTREAM,Nasdaq,ndaq,2
+DOWNSTREAM,Northrop Grumman,noc,2
+DOWNSTREAM,PG&E,pcg,2
+DOWNSTREAM,PTC,ptc,2
+DOWNSTREAM,Palantir,pltr,2
+DOWNSTREAM,Palo Alto Networks,panw,2
+DOWNSTREAM,Quest Diagnostics,dgx,2
+DOWNSTREAM,RTX,rtx,2
+DOWNSTREAM,Rapid7,rpd,2
+DOWNSTREAM,Reddit,rddt,2
+DOWNSTREAM,Rivian Automotive,rivn,2
+DOWNSTREAM,Rockwell Automation,rok,2
+DOWNSTREAM,Roper Technologies,rop,2
+DOWNSTREAM,SailPoint,sail,2
+DOWNSTREAM,Salesforce,crm,2
+DOWNSTREAM,SentinelOne,s,2
+DOWNSTREAM,ServiceNow,now,2
+DOWNSTREAM,Snowflake,snow,2
+DOWNSTREAM,Sunrun,run,2
+DOWNSTREAM,Tenable,tenb,2
+DOWNSTREAM,Twilio,twlo,2
+DOWNSTREAM,Tyler Technologies,tyl,2
+DOWNSTREAM,Universal Health Services,uhs,2
+DOWNSTREAM,Varonis Systems,vrns,2
+DOWNSTREAM,Veeva Systems,veev,2
+DOWNSTREAM,Workday,wday,2
+DOWNSTREAM,BioMarin Pharmaceutical,bmrn,3
+DOWNSTREAM,Boeing,boeing,3
+DOWNSTREAM,Cleveland-Cliffs,clf,3
+DOWNSTREAM,Eli Lilly,lly,3
+DOWNSTREAM,Goldman Sachs,gs,3
+DOWNSTREAM,Huntington Ingalls Industries,hii,3
+DOWNSTREAM,Interactive Brokers,ibkr,3
+DOWNSTREAM,Robinhood,hood,3
+DOWNSTREAM,nCino,ncno,3
+DOWNSTREAM,Cardinal Health,cah,4
+DOWNSTREAM,Cboe Global Markets,cboe,4
+DOWNSTREAM,Cencora,cor,4
+DOWNSTREAM,FedEx,fdx,4
+DOWNSTREAM,General Dynamics,gd,4
+DOWNSTREAM,KeyCorp,key,4
+DOWNSTREAM,McKesson,mck,4
+DOWNSTREAM,Truist Financial,tfc,4
+DOWNSTREAM,United Parcel Service,ups,4
+DOWNSTREAM,Zions Bancorporation,zion,4
+DOWNSTREAM,Broadridge,br,5
+DOWNSTREAM,CVS Health,cvs,5
+DOWNSTREAM,FedEx Freight,fdxf,5
+DOWNSTREAM,Revvity,rvty,5
+DOWNSTREAM,The Cigna Group,ci,5
+DOWNSTREAM,Thermo Fisher Scientific,tmo,5
+UPSTREAM,Arm Holdings,arm,1
+UPSTREAM,Cadence Design Systems,cdns,1
+UPSTREAM,Lumentum,lite,1
+UPSTREAM,Micron,mu,1
+UPSTREAM,Monolithic Power,mpwr,1
+UPSTREAM,Synopsys,snps,1
+UPSTREAM,Lam Research,lrcx,2
