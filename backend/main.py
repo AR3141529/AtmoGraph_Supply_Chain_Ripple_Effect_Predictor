@@ -2,7 +2,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI
 import pandas as pd
 from pathlib import Path
-
+# API endpoints for retrieving supply chain information
 app = FastAPI(
     title="AtmoGraph API",
     description="Supply Chain Ripple Effect Predictor",
