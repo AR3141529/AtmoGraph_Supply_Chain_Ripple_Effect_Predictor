@@ -1,0 +1,97 @@
+node_id,company,sector
+gild,Gilead Sciences,Healthcare
+aes,AES,Energy
+amat,Applied Materials,AI & Tech
+intc,Intel,AI & Tech
+avgo,Broadcom,AI & Tech
+cdw,CDW,AI & Tech
+smci,Super Micro,AI & Tech
+crwv,CoreWeave,AI & Tech
+ampx,Amprius Technologies,EV & Mobility
+tdy,Teledyne Technologies,Defense & Space
+gd,General Dynamics,Defense & Space
+fdx,FedEx,Industrials
+tmo,Thermo Fisher Scientific,Healthcare
+pfe,Pfizer,Healthcare
+bwa,BorgWarner,EV & Mobility
+bkr,Baker Hughes,Energy
+gev,GE Vernova,Energy
+csx,CSX,Industrials
+nsc,Norfolk Southern,Industrials
+wab,Wabtec,Industrials
+etr,Entergy,Energy
+duk,Duke Energy,Energy
+eqix,Equinix,AI & Tech
+d,Dominion Energy,Energy
+itri,Itron,Energy
+pwr,Quanta Services,Energy
+nee,NextEra Energy,Energy
+stld,Steel Dynamics,Raw Materials
+fcx,Freeport-McMoRan,Raw Materials
+cmi,Cummins,Industrials
+pcar,Paccar,Industrials
+cvx,Chevron,Energy
+dow,Dow,Raw Materials
+lin,Linde plc,Raw Materials
+cf,CF Industries,Raw Materials
+xom,ExxonMobil,Energy
+oke,Oneok,Energy
+tsla,Tesla,EV & Mobility
+axp,American Express,Finance
+coin,Coinbase,Finance
+blk,BlackRock,Finance
+tru,TransUnion,Finance
+bac,Bank of America,Finance
+fis,FIS,Finance
+cof,Capital One,Finance
+ma,Mastercard,Finance
+usb,U.S. Bancorp,Finance
+stt,State Street,Finance
+ups,United Parcel Service,Industrials
+v,Visa,Finance
+ice,Intercontinental Exchange,Finance
+bny,BNY,Finance
+de,Deere &,Industrials
+mod,Modine Manufacturing,AI & Tech
+fix,Comfort Systems USA,AI & Tech
+tt,Trane Technologies,Industrials
+cat,Caterpillar,Industrials
+gsat,Globalstar,Defense & Space
+rtx,RTX,Defense & Space
+boeing,Boeing,Defense & Space
+lmt,Lockheed Martin,Defense & Space
+qcom,Qualcomm,AI & Tech
+orcl,Oracle,AI & Tech
+msft,Microsoft,AI & Tech
+gddy,GoDaddy,AI & Tech
+glw,Corning,AI & Tech
+oklo,Oklo,Energy
+meta,Meta Platforms,AI & Tech
+wmb,Williams Companies,Energy
+nvda,Nvidia,AI & Tech
+ibm,IBM,AI & Tech
+t,AT&T,AI & Tech
+aapl,Apple,AI & Tech
+googl,Alphabet,AI & Tech
+amzn,Amazon,AI & Tech
+ncno,nCino,Finance
+crm,Salesforce,AI & Tech
+veev,Veeva Systems,Healthcare
+lly,Eli Lilly,Healthcare
+ci,The Cigna Group,Healthcare
+cvs,CVS Health,Healthcare
+bax,Baxter International,Healthcare
+cah,Cardinal Health,Healthcare
+abbv,AbbVie,Healthcare
+podd,Insulet,Healthcare
+amgn,Amgen,Healthcare
+cor,Cencora,Healthcare
+regn,Regeneron,Healthcare
+alny,Alnylam Pharmaceuticals,Healthcare
+bdx,Becton Dickinson,Healthcare
+wso,Watsco,Industrials
+hon,Honeywell,Defense & Space
+smr,NuScale Power,Energy
+unh,UnitedHealth,Healthcare
+ntra,Natera,Healthcare
+mmm,3M,Industrials

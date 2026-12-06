@@ -1,0 +1,2 @@
+model,cv_roc_auc_mean,cv_roc_auc_std
+Logistic Regression,0.7336023437500001,0.004431703399132428

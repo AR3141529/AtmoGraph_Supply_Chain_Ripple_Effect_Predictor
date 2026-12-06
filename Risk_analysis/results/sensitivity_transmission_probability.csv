@@ -1,0 +1,4 @@
+base_p,mean_cascade_size,max_cascade_size,spearman_rank_vs_0.30,top10_overlap_vs_0.30
+0.15,0.302,4.083,0.988,6
+0.3,0.873,11.607,1.0,10
+0.45,1.863,22.557,0.994,8

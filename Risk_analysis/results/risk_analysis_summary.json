@@ -1,0 +1,44 @@
+{
+  "n_disruptions": 100000,
+  "n_train": 80000,
+  "n_test": 20000,
+  "impact_weights": {
+    "sev": 0.3,
+    "prod": 0.25,
+    "rev": 0.2,
+    "rec": 0.25
+  },
+  "tier_thresholds": {
+    "P50": 0.3280624483173642,
+    "P75": 0.4462780839691041,
+    "P90": 0.5558053637333469
+  },
+  "riskiest_disruption_type": "Cyber Attack",
+  "riskiest_industry": "Electronics",
+  "riskiest_region": "Asia-Pacific",
+  "best_classifier": "Logistic Regression",
+  "best_classifier_roc_auc": 0.7341409051117238,
+  "best_classifier_pr_auc": 0.45382693794197343,
+  "high_risk_base_rate": 0.2497,
+  "best_regressor": "Ridge",
+  "best_regressor_r2": 0.21721406793131626,
+  "best_regressor_mae": 0.11741844553063481,
+  "cv_roc_auc": [
+    0.7336023437500001,
+    0.004431703399132428
+  ],
+  "backup_recovery_days_pct_change": -28.815070169978053,
+  "backup_high_risk_pct_change": -16.836026830928873,
+  "network": {
+    "companies": 382,
+    "links": 556,
+    "base_p": 0.3,
+    "sims_per_seed": 1000,
+    "top_company": "Boeing",
+    "top_company_expected_hits": 1.636,
+    "n_critical": 39,
+    "spearman_vs_repo_baseline": 0.9886717864760508,
+    "articulation_points": 96
+  },
+  "nlp_reports_scored": 0
+}
