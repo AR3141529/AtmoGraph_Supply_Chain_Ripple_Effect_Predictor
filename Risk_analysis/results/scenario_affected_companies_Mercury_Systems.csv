@@ -1,0 +1,26 @@
+node_id,company,sector,p_affected,expected_sector_impact
+lmt,Lockheed Martin,Defense & Space,0.529,0.1916
+rtx,RTX,Defense & Space,0.434,0.1572
+lhx,L3Harris,Defense & Space,0.364,0.1318
+noc,Northrop Grumman,Defense & Space,0.348,0.1261
+boeing,Boeing,Defense & Space,0.263,0.0953
+fdx,FedEx,Industrials,0.1,0.0326
+ups,United Parcel Service,Industrials,0.083,0.0271
+br,Broadridge,Finance,0.038,0.0131
+tmo,Thermo Fisher Scientific,Healthcare,0.036,0.0127
+fdxf,FedEx Freight,Industrials,0.036,0.0117
+rvty,Revvity,Healthcare,0.033,0.0116
+amzn,Amazon,AI & Tech,0.033,0.0112
+rpd,Rapid7,Defense & Space,0.018,0.0065
+estc,Elastic,Defense & Space,0.018,0.0065
+kkr,KKR,Finance,0.017,0.0059
+gddy,GoDaddy,AI & Tech,0.016,0.0054
+wday,Workday,AI & Tech,0.015,0.0051
+snow,Snowflake,AI & Tech,0.015,0.0051
+sail,SailPoint,Defense & Space,0.014,0.0051
+gs,Goldman Sachs,Finance,0.014,0.0048
+mrna,Moderna,Healthcare,0.013,0.0046
+idxx,IDEXX Laboratories,Healthcare,0.013,0.0046
+veev,Veeva Systems,Healthcare,0.013,0.0046
+tech,Bio-Techne,Healthcare,0.013,0.0046
+mdb,MongoDB,AI & Tech,0.013,0.0044

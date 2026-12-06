@@ -1,0 +1,10 @@
+origin,disruption_type,severity_multiplier,expected_companies_hit,p_hit_5_or_more,p95_companies_hit,sectors_reached,scenario_impact_index
+Boeing,Natural Disaster,1.198,2.816,0.173,16.0,7,0.962
+Boeing,Cyber Attack,1.319,3.335,0.207,17.0,7,1.142
+Boeing,Port Congestion,0.765,1.05,0.06,6.0,6,0.355
+RTX,Natural Disaster,1.198,1.934,0.094,10.0,7,0.676
+RTX,Cyber Attack,1.319,2.37,0.124,13.05,7,0.828
+RTX,Port Congestion,0.765,0.717,0.024,3.0,5,0.254
+Mercury Systems,Natural Disaster,1.198,2.781,0.141,9.0,7,0.99
+Mercury Systems,Cyber Attack,1.319,3.275,0.173,11.0,7,1.165
+Mercury Systems,Port Congestion,0.765,1.317,0.025,4.0,5,0.474

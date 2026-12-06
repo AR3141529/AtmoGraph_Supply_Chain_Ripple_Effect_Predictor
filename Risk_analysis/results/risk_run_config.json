@@ -1,0 +1,32 @@
+{
+  "random_state": 42,
+  "features": [
+    "disruption_type_std",
+    "industry",
+    "supplier_tier",
+    "supplier_region",
+    "supplier_size",
+    "has_backup_supplier"
+  ],
+  "test_size": 0.2,
+  "impact_weights": {
+    "sev": 0.3,
+    "prod": 0.25,
+    "rev": 0.2,
+    "rec": 0.25
+  },
+  "base_p": 0.3,
+  "sims_per_seed": 1000,
+  "ind2sect": {
+    "Electronics": "AI & Tech",
+    "Automotive": "EV & Mobility",
+    "Pharmaceuticals": "Healthcare",
+    "Aerospace": "Defense & Space",
+    "Consumer Goods": "Industrials"
+  },
+  "risk_score_weights": {
+    "criticality": 0.45,
+    "exposure": 0.35,
+    "sector": 0.2
+  }
+}
