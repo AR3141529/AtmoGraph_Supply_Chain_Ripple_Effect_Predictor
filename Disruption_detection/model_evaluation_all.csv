@@ -1,0 +1,10 @@
+task,model,MAE,RMSE,R2,accuracy,precision,recall,f1,macro_f1
+Model 1: Recovery days (regression),Baseline (mean),42.443,57.379,-0.0,,,,,
+Model 1: Recovery days (regression),Ridge,39.399,53.793,0.121,,,,,
+Model 1: Recovery days (regression),Random Forest,39.694,54.19,0.108,,,,,
+Model 2: Severity (5-class),Baseline (most frequent),,,,0.3156,0.0996,0.3156,0.1514,0.0959
+Model 2: Severity (5-class),Logistic Regression,,,,0.2596,0.3266,0.2596,0.2317,0.2293
+Model 2: Severity (5-class),Random Forest,,,,0.2688,0.3308,0.2688,0.2464,0.2408
+Model 3: Permanent supplier change (binary),Baseline (most frequent),,,,0.7574,0.0,0.0,0.0,0.431
+Model 3: Permanent supplier change (binary),Logistic Regression,,,,0.5686,0.3061,0.6149,0.4088,0.5346
+Model 3: Permanent supplier change (binary),Random Forest,,,,0.5624,0.2961,0.5838,0.3929,0.5254

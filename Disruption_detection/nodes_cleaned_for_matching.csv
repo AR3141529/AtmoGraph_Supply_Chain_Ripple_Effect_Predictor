@@ -1,0 +1,383 @@
+node_id,name,ticker,sector,segment,has_ticker,sector_en,n_customers,n_suppliers,degree_total,role,pr_supplier_importance,pr_customer_importance,betweenness,component_id,component_size,downstream_reach,upstream_reach,reach_2hop,reach_3hop,n_customer_sectors,n_supplier_sectors,cross_sector_out_share,downstream_cross_sector_share,sim_expected_cascade,segment_freq
+a,Agilent Technologies,A,medicin,Life science tools,1,Healthcare,1,0,1,supplier_only,0.0037029243874195,0.0012917803030925,0.0,0,355,8,0,2,4,1,0,0.0,0.0,1.11,0.0183246073298429
+aapl,Apple,AAPL,ai,Devices & electronics manufacturing,1,AI & Tech,2,12,14,both,0.0027373621410854,0.0106978965740164,0.0018476308882442,0,355,19,17,17,19,1,3,0.0,0.7368421052631579,4.96,0.0104712041884816
+abbv,AbbVie,ABBV,medicin,Big pharma,1,Healthcare,3,1,4,both,0.0020170614154893,0.0023898986901244,4.834921950545656e-05,0,355,7,1,5,7,1,1,0.0,0.0,2.46,0.0183246073298429
+abt,Abbott Laboratories,ABT,medicin,Diagnostics,1,Healthcare,1,0,1,supplier_only,0.0020661438988116,0.0012917803030925,0.0,0,355,5,0,2,3,1,0,0.0,0.0,0.89,0.013089005235602
+acn,Accenture,ACN,ai,IT consultants & integrators,1,AI & Tech,0,2,2,customer_only,0.0013253335585337,0.0027969040242518,0.0,0,355,0,47,0,0,0,2,0.0,0.0,0.0,0.013089005235602
+adbe,Adobe,ADBE,ai,AI software & productivity,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0020646705951627,0.0,0,355,0,80,0,0,0,1,0.0,0.0,0.0,0.0366492146596858
+adi,Analog Devices,ADI,ai,Chips & accelerators,1,AI & Tech,1,0,1,supplier_only,0.0015192601558213,0.0012917803030925,0.0,0,355,20,0,3,18,1,0,0.0,0.7,2.69,0.0340314136125654
+adsk,Autodesk,ADSK,ai,AI software & productivity,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.0366492146596858
+aee,Ameren,AEE,energi,Utilities & power producers,1,Energy,2,0,2,supplier_only,0.0036031408166466,0.0012917803030925,0.0,0,355,63,0,42,50,1,0,1.0,1.0,14.965,0.0785340314136125
+aep,American Electric Power,AEP,energi,Utilities & power producers,1,Energy,0,2,2,customer_only,0.0013253335585337,0.0018146938207267,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0785340314136125
+aes,AES,AES,energi,Utilities & power producers,1,Energy,3,0,3,supplier_only,0.003255894747625,0.0012917803030925,0.0,0,355,20,0,18,19,2,0,0.6666666666666666,0.9,5.745,0.0785340314136125
+akam,Akamai Technologies,AKAM,ai,Cloud platforms,1,AI & Tech,1,1,2,both,0.0017008942827876,0.0015064279532139,5.525625086337892e-05,0,355,1,8,1,1,1,1,0.0,0.0,0.515,0.0209424083769633
+alab,Astera Labs,ALAB,ai,Data centers,1,AI & Tech,1,0,1,supplier_only,0.0025666729583487,0.0012917803030925,0.0,0,355,63,0,28,36,1,0,0.0,0.7142857142857143,10.935,0.0445026178010471
+alb,Albemarle,ALB,raavarer,Mining & critical minerals,1,Raw Materials,1,1,2,both,0.0014505204666183,0.0018945276129948,3.798867246857301e-05,0,355,1,7,1,1,1,1,1.0,1.0,0.5,0.013089005235602
+alny,Alnylam Pharmaceuticals,ALNY,medicin,Biotech & innovation,1,Healthcare,1,1,2,both,0.0027967458514311,0.0023898986901244,4.834921950545656e-05,0,355,7,1,3,5,1,1,0.0,0.0,1.415,0.0261780104712041
+alsn,Allison Transmission,ALSN,elbil,Drivetrain & vehicle components,1,EV & Mobility,1,0,1,supplier_only,0.0018464613563972,0.0012917803030925,0.0,0,355,2,0,2,2,1,0,1.0,1.0,0.715,0.0157068062827225
+amat,Applied Materials,AMAT,ai,Semiconductor equipment & IP,1,AI & Tech,1,1,2,both,0.0018489621704428,0.0023898986901244,0.0005387484459179,0,355,78,1,4,34,1,1,0.0,0.6410256410256411,6.2,0.0261780104712041
+amd,AMD,AMD,ai,Chips & accelerators,1,AI & Tech,8,1,9,both,0.0068662473957807,0.0020742160957284,0.0004811898512685,0,355,98,2,64,73,2,1,0.125,0.7040816326530612,26.305,0.0340314136125654
+amgn,Amgen,AMGN,medicin,Biotech & innovation,1,Healthcare,1,1,2,both,0.0015161550363145,0.0051904178795638,8.288437629506838e-05,0,355,3,4,2,3,1,1,0.0,0.0,0.9,0.0261780104712041
+amp,Ameriprise Financial,AMP,finans,Asset & alternative managers,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0015114039804989,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+ampx,Amprius Technologies,AMPX,elbil,Battery cells & power chips,1,EV & Mobility,2,0,2,supplier_only,0.0041562131272002,0.0012917803030925,0.0,0,355,80,0,4,7,1,0,1.0,0.95,2.815,0.0104712041884816
+amt,American Tower,AMT,ai,"Telecom, cable & towers",1,AI & Tech,3,0,3,supplier_only,0.0025965511005614,0.0012917803030925,0.0,0,355,6,0,6,6,1,0,0.0,0.0,2.78,0.0235602094240837
+amzn,Amazon,AMZN,ai,Cloud platforms,1,AI & Tech,27,21,48,both,0.0306633914843848,0.0174246463319495,0.0214416125615877,0,355,62,59,35,57,5,6,0.4814814814814814,0.7258064516129032,18.47,0.0209424083769633
+anet,Arista Networks,ANET,ai,Data centers,1,AI & Tech,2,1,3,both,0.0021292125748633,0.0016441020995571,0.0001174195330846,0,355,19,2,17,18,1,1,0.0,0.5789473684210527,4.66,0.0445026178010471
+aos,A. O. Smith,AOS,industri,"Building products, HVAC & elevators",1,Industrials,1,0,1,supplier_only,0.0025666729583487,0.0012917803030925,0.0,0,355,63,0,28,36,1,0,1.0,0.984126984126984,10.245,0.013089005235602
+apd,Air Products,APD,raavarer,Industrial gases & chemicals,1,Raw Materials,0,1,1,customer_only,0.0013253335585337,0.0016578197654364,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0104712041884816
+aph,Amphenol,APH,ai,Data centers,1,AI & Tech,1,0,1,supplier_only,0.0015192601558213,0.0012917803030925,0.0,0,355,20,0,3,18,1,0,0.0,0.7,3.275,0.0445026178010471
+apo,Apollo Global,APO,finans,Asset & alternative managers,1,Finance,0,2,2,customer_only,0.0013253335585337,0.0018774434428428,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+app,AppLovin,APP,ai,AI software & productivity,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0020646705951627,0.0,0,355,0,80,0,0,0,1,0.0,0.0,0.0,0.0366492146596858
+ares,Ares Management,ARES,finans,Asset & alternative managers,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0025784858409284,0.0,0,355,0,3,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+arm,Arm Holdings,ARM,ai,Chips & accelerators,1,AI & Tech,6,0,6,supplier_only,0.0083334594530009,0.0012917803030925,0.0,0,355,116,0,71,91,1,0,0.0,0.6637931034482759,30.44,0.0340314136125654
+asts,AST SpaceMobile,ASTS,forsvar,Space industry & satellites,1,Defense & Space,2,1,3,both,0.0018193670384182,0.0015114039804989,3.108164111065064e-05,0,355,5,1,5,5,1,1,1.0,1.0,1.785,0.0209424083769633
+ati,ATI,ATI,raavarer,Steel & specialty metals,1,Raw Materials,3,0,3,supplier_only,0.0025331441377013,0.0012917803030925,0.0,0,355,80,0,7,12,1,0,1.0,0.9875,9.075,0.0104712041884816
+ato,Atmos Energy,ATO,energi,Utilities & power producers,1,Energy,0,2,2,customer_only,0.0013253335585337,0.0040047287633433,0.0,0,355,0,5,0,0,0,1,0.0,0.0,0.0,0.0785340314136125
+avav,AeroVironment,AVAV,forsvar,Drones & autonomous systems,1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0018408394966084,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0052356020942408
+avgo,Broadcom,AVGO,ai,Chips & accelerators,1,AI & Tech,4,1,5,both,0.0053736982147442,0.0016578197654364,7.275406363678225e-05,0,355,38,1,20,36,2,1,0.25,0.6578947368421053,8.35,0.0340314136125654
+axon,Axon Enterprise,AXON,forsvar,Dual-use technology,1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0022478448307359,0.0,0,355,0,46,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+axp,American Express,AXP,finans,Payment rails & networks,1,Finance,2,0,2,supplier_only,0.003738336073839,0.0012917803030925,0.0,0,355,3,0,3,3,1,0,0.0,0.0,1.265,0.0235602094240837
+azo,AutoZone,AZO,elbil,Parts retail & used cars,1,EV & Mobility,0,1,1,customer_only,0.0013253335585337,0.0020646705951627,0.0,0,355,0,80,0,0,0,1,0.0,0.0,0.0,0.0052356020942408
+bac,Bank of America,BAC,finans,Banks,1,Finance,0,4,4,customer_only,0.0013253335585337,0.0037282669161664,0.0,0,355,0,5,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+bah,Booz Allen Hamilton,BAH,forsvar,Communications & defense data,1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.0078534031413612
+bax,Baxter International,BAX,medicin,Medtech & devices,1,Healthcare,2,0,2,supplier_only,0.0027382479479666,0.0012917803030925,0.0,0,355,4,0,3,4,1,0,0.0,0.0,1.51,0.0209424083769633
+bdx,Becton Dickinson,BDX,medicin,Medtech & devices,1,Healthcare,1,1,2,both,0.0024520157312953,0.0023898986901244,6.907031357922365e-06,3,3,1,1,1,1,1,1,0.0,0.0,0.47,0.0209424083769633
+be,Bloom Energy,BE,energi,Power equipment,1,Energy,3,0,3,supplier_only,0.0065439089543053,0.0012917803030925,0.0,0,355,78,0,8,43,2,0,0.6666666666666666,0.9743589743589745,7.155,0.013089005235602
+ben,Franklin Templeton,BEN,finans,Asset & alternative managers,1,Finance,0,2,2,customer_only,0.0013253335585337,0.0029720118981963,0.0,0,355,0,13,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+bkr,Baker Hughes,BKR,energi,Oilfield services & equipment,1,Energy,3,0,3,supplier_only,0.0066858010168742,0.0012917803030925,0.0,0,355,16,0,8,12,2,0,0.3333333333333333,0.5,3.435,0.0078534031413612
+blbd,Blue Bird,BLBD,industri,"Machinery, engines & locomotives",1,Industrials,0,1,1,customer_only,0.0013253335585337,0.0017022724509831,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+blk,BlackRock,BLK,finans,Asset & alternative managers,1,Finance,0,6,6,customer_only,0.0013253335585337,0.0060010413328439,0.0,0,355,0,17,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+bmrn,BioMarin Pharmaceutical,BMRN,medicin,Biotech & innovation,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0026049351023563,0.0,0,355,0,63,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+bmy,Bristol Myers Squibb,BMY,medicin,Big pharma,1,Healthcare,2,0,2,supplier_only,0.001730829198818,0.0012917803030925,0.0,0,355,6,0,4,6,1,0,0.0,0.0,1.895,0.0183246073298429
+bny,BNY,BNY,finans,Banks,1,Finance,4,0,4,supplier_only,0.0037664782661839,0.0012917803030925,0.0,0,355,4,0,4,4,1,0,0.0,0.0,2.01,0.0261780104712041
+boeing,Boeing,BA,forsvar,Military platforms,1,Defense & Space,2,15,17,both,0.0074312743318289,0.0123596498525488,0.0113660956854077,0,355,75,32,7,40,1,3,1.0,0.8266666666666667,8.245,0.0235602094240837
+br,Broadridge,BR,finans,Exchanges & market data,1,Finance,2,1,3,both,0.0022900738154415,0.003237540146355,0.0005732836027075,0,355,3,34,3,3,1,1,0.0,0.0,1.27,0.0340314136125654
+bwa,BorgWarner,BWA,elbil,Drivetrain & vehicle components,1,EV & Mobility,1,2,3,both,0.0014505204666183,0.0029389578836403,1.381406271584473e-05,0,355,1,2,1,1,1,1,0.0,0.0,0.53,0.0157068062827225
+bwxt,BWX Technologies,BWXT,energi,Nuclear energy & uranium,1,Energy,1,0,1,supplier_only,0.0041721827151281,0.0012917803030925,0.0,0,355,45,0,6,12,1,0,0.0,0.8444444444444444,4.3,0.013089005235602
+bx,Blackstone,BX,finans,Asset & alternative managers,1,Finance,0,2,2,customer_only,0.0013253335585337,0.0018774434428428,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+c,Citigroup,C,finans,Banks,1,Finance,0,2,2,customer_only,0.0013253335585337,0.0015136224014828,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+caci,CACI International,CACI,forsvar,Communications & defense data,1,Defense & Space,1,0,1,supplier_only,0.0014004457033845,0.0012917803030925,0.0,0,355,1,0,1,1,1,0,0.0,0.0,0.515,0.0078534031413612
+cah,Cardinal Health,CAH,medicin,Distribution & pharmacy infrastructure,1,Healthcare,1,6,7,both,0.0020201706223517,0.0054415583322096,0.000524934383202,0,355,2,74,2,2,1,1,0.0,0.0,0.755,0.0157068062827225
+carr,Carrier Global,CARR,ai,"Cooling, power & data center infrastructure",1,AI & Tech,1,0,1,supplier_only,0.0018886746449145,0.0012917803030925,0.0,4,3,1,0,1,1,1,0,1.0,1.0,0.54,0.0104712041884816
+cat,Caterpillar,CAT,industri,"Machinery, engines & locomotives",1,Industrials,5,4,9,both,0.0056887906068922,0.0035451859231672,0.0009433853663028,0,355,29,6,9,27,3,2,0.8,0.9310344827586208,5.725,0.0157068062827225
+cboe,Cboe Global Markets,CBOE,finans,Exchanges & market data,1,Finance,0,2,2,customer_only,0.0013253335585337,0.0057896753522567,0.0,0,355,0,66,0,0,0,1,0.0,0.0,0.0,0.0340314136125654
+cci,Crown Castle,CCI,ai,"Telecom, cable & towers",1,AI & Tech,3,0,3,supplier_only,0.0025965511005614,0.0012917803030925,0.0,0,355,6,0,6,6,1,0,0.0,0.0,2.91,0.0235602094240837
+cdns,Cadence Design Systems,CDNS,ai,Semiconductor equipment & IP,1,AI & Tech,3,0,3,supplier_only,0.0093267196159897,0.0012917803030925,0.0,0,355,115,0,23,82,1,0,0.0,0.6695652173913044,22.5,0.0261780104712041
+cdw,CDW,CDW,ai,IT consultants & integrators,1,AI & Tech,0,3,3,customer_only,0.0013253335585337,0.0043960663186871,0.0,0,355,0,47,0,0,0,1,0.0,0.0,0.0,0.013089005235602
+ceg,Constellation Energy,CEG,energi,Utilities & power producers,1,Energy,1,0,1,supplier_only,0.0020541004300125,0.0012917803030925,0.0,0,355,18,0,16,17,1,0,1.0,0.9444444444444444,4.095,0.0785340314136125
+cf,CF Industries,CF,raavarer,Fertilizers,1,Raw Materials,0,3,3,customer_only,0.0013253335585337,0.0031159592207198,0.0,0,355,0,7,0,0,0,2,0.0,0.0,0.0,0.0052356020942408
+chtr,Charter Communications,CHTR,ai,"Telecom, cable & towers",1,AI & Tech,0,3,3,customer_only,0.0013253335585337,0.0088909090097682,0.0,0,355,0,27,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+ci,The Cigna Group,CI,medicin,Distribution & pharmacy infrastructure,1,Healthcare,1,3,4,both,0.0024520157312953,0.0124344610541133,0.0005940046967813,0,355,1,86,1,1,1,1,0.0,0.0,0.47,0.0157068062827225
+cien,Ciena,CIEN,ai,Data centers,1,AI & Tech,0,2,2,customer_only,0.0013253335585337,0.0021153690933664,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0445026178010471
+clf,Cleveland-Cliffs,CLF,raavarer,Steel & specialty metals,1,Raw Materials,1,1,2,both,0.0014505204666183,0.0028562923761752,0.0003591656306119,0,355,1,61,1,1,1,1,1.0,1.0,0.49,0.0104712041884816
+cmcsa,Comcast,CMCSA,ai,"Telecom, cable & towers",1,AI & Tech,0,3,3,customer_only,0.0013253335585337,0.0056243803724897,0.0,0,355,0,23,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+cme,CME Group,CME,finans,Exchanges & market data,1,Finance,2,1,3,both,0.0021703451881049,0.0020646705951627,0.0007344476677257,0,355,2,80,2,2,1,1,0.0,0.0,0.94,0.0340314136125654
+cmi,Cummins,CMI,industri,"Machinery, engines & locomotives",1,Industrials,3,1,4,both,0.0040998257019205,0.0014486543583828,2.762812543168946e-05,0,355,4,1,4,4,1,1,0.0,0.0,1.825,0.0157068062827225
+cms,CMS Energy,CMS,energi,Utilities & power producers,1,Energy,1,0,1,supplier_only,0.0020541004300125,0.0012917803030925,0.0,0,355,18,0,16,17,1,0,1.0,0.9444444444444444,4.485,0.0785340314136125
+cnc,Centene,CNC,medicin,Health insurers & care providers,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0118625863036429,0.0,0,355,0,87,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+cnp,CenterPoint Energy,CNP,energi,Utilities & power producers,1,Energy,2,0,2,supplier_only,0.003079212085589,0.0012917803030925,0.0,0,355,3,0,3,3,1,0,0.0,0.3333333333333333,1.295,0.0785340314136125
+cof,Capital One,COF,finans,Consumer lenders & card issuers,1,Finance,0,4,4,customer_only,0.0013253335585337,0.0026113015631904,0.0,0,355,0,63,0,0,0,2,0.0,0.0,0.0,0.0052356020942408
+cohr,Coherent,COHR,ai,Data centers,1,AI & Tech,1,0,1,supplier_only,0.0015192601558213,0.0012917803030925,0.0,0,355,20,0,3,18,1,0,0.0,0.7,2.96,0.0445026178010471
+coin,Coinbase,COIN,finans,Brokers & fintech,1,Finance,1,1,2,both,0.0015131139206606,0.0018408394966084,6.907031357922365e-06,0,355,1,1,1,1,1,1,0.0,0.0,0.455,0.0183246073298429
+cop,ConocoPhillips,COP,energi,Oil & gas production,1,Energy,1,2,3,both,0.0018886746449145,0.0025454830895377,2.072109407376709e-05,0,355,1,3,1,1,1,1,0.0,0.0,0.45,0.0209424083769633
+cor,Cencora,COR,medicin,Distribution & pharmacy infrastructure,1,Healthcare,1,9,10,both,0.0020201706223517,0.0118156088486801,0.0011465672054151,0,355,2,83,2,2,1,1,0.0,0.0,0.715,0.0157068062827225
+cpay,Corpay,CPAY,finans,Payment rails & networks,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0014137934572071,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+crdo,Credo Technology,CRDO,ai,Data centers,1,AI & Tech,1,0,1,supplier_only,0.0025666729583487,0.0012917803030925,0.0,0,355,63,0,28,36,1,0,0.0,0.7142857142857143,11.23,0.0445026178010471
+crm,Salesforce,CRM,ai,AI software & productivity,1,AI & Tech,2,2,4,both,0.0067322054831477,0.002938518658316,0.0017543859649122,0,355,14,61,7,10,2,2,1.0,1.0,2.69,0.0366492146596858
+crwd,CrowdStrike,CRWD,forsvar,"Identity, network & endpoint",1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+crwv,CoreWeave,CRWV,ai,Cloud platforms,1,AI & Tech,1,3,4,both,0.0020541004300125,0.0031055902476492,0.0005525625086337,0,355,18,16,16,17,1,1,0.0,0.6111111111111112,4.205,0.0209424083769633
+csco,Cisco,CSCO,ai,Data centers,1,AI & Tech,1,0,1,supplier_only,0.0017008942827876,0.0012917803030925,0.0,0,355,1,0,1,1,1,0,0.0,0.0,0.5,0.0445026178010471
+csx,CSX,CSX,industri,"Rail, parcel & freight",1,Industrials,2,1,3,both,0.0030153568176762,0.0016578197654364,1.381406271584473e-05,0,355,2,1,2,2,1,1,1.0,1.0,0.99,0.0183246073298429
+ctsh,Cognizant,CTSH,ai,IT consultants & integrators,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0022478448307359,0.0,0,355,0,46,0,0,0,1,0.0,0.0,0.0,0.013089005235602
+cvlt,Commvault Systems,CVLT,forsvar,Detection & response,1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0022478448307359,0.0,0,355,0,46,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+cvs,CVS Health,CVS,medicin,Distribution & pharmacy infrastructure,1,Healthcare,1,3,4,both,0.0024520157312953,0.0122934608768243,0.0005732836027075,0,355,1,83,1,1,1,1,0.0,0.0,0.505,0.0157068062827225
+cvx,Chevron,CVX,energi,Oil & gas production,1,Energy,1,4,5,both,0.0020541004300125,0.0039747017615729,0.0011753465027397,0,355,18,11,16,17,1,2,1.0,0.9444444444444444,4.425,0.0209424083769633
+cw,Curtiss-Wright,CW,energi,Nuclear energy & uranium,1,Energy,1,0,1,supplier_only,0.0018886746449145,0.0012917803030925,0.0,1,4,1,0,1,1,1,0,0.0,0.0,0.505,0.013089005235602
+d,Dominion Energy,D,energi,Utilities & power producers,1,Energy,1,2,3,both,0.0024520157312953,0.0018146938207267,1.381406271584473e-05,0,355,1,2,1,1,1,1,0.0,0.0,0.555,0.0785340314136125
+dan,Dana,DAN,elbil,Drivetrain & vehicle components,1,EV & Mobility,2,0,2,supplier_only,0.0019716482644818,0.0012917803030925,0.0,0,355,3,0,3,3,2,0,0.5,0.6666666666666666,1.32,0.0157068062827225
+dco,Ducommun,DCO,forsvar,"Radar, sensors & electronics",1,Defense & Space,4,0,4,supplier_only,0.002251804100821,0.0012917803030925,0.0,0,355,79,0,6,11,1,0,0.0,0.7848101265822784,8.295,0.0078534031413612
+dd,DuPont,DD,industri,Components & automation,1,Industrials,1,0,1,supplier_only,0.0024520157312953,0.0012917803030925,0.0,6,2,1,0,1,1,1,0,1.0,1.0,0.5,0.0157068062827225
+ddog,Datadog,DDOG,ai,"Data, analytics & enterprise AI",1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.013089005235602
+de,Deere &,DE,industri,"Machinery, engines & locomotives",1,Industrials,0,2,2,customer_only,0.0013253335585337,0.0027559381524683,0.0,0,355,0,2,0,0,0,2,0.0,0.0,0.0,0.0157068062827225
+dell,Dell Technologies,DELL,ai,Data centers,1,AI & Tech,3,3,6,both,0.0026585374111706,0.0037058030490162,0.0004685269604457,0,355,20,14,4,18,1,1,0.0,0.55,3.745,0.0445026178010471
+dgx,Quest Diagnostics,DGX,medicin,Diagnostics,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0020646705951627,0.0,0,355,0,80,0,0,0,1,0.0,0.0,0.0,0.013089005235602
+dhr,Danaher,DHR,medicin,Life science tools,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0023898986901244,0.0,9,2,0,1,0,0,0,1,0.0,0.0,0.0,0.0183246073298429
+dlr,Digital Realty,DLR,ai,Data centers,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0023898986901244,0.0,10,2,0,1,0,0,0,1,0.0,0.0,0.0,0.0445026178010471
+dow,Dow,DOW,raavarer,Industrial gases & chemicals,1,Raw Materials,0,2,2,customer_only,0.0013253335585337,0.0027559381524683,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0104712041884816
+drs,Leonardo DRS,DRS,forsvar,"Radar, sensors & electronics",1,Defense & Space,1,0,1,supplier_only,0.001550669993086,0.0012917803030925,0.0,0,355,1,0,1,1,1,0,0.0,0.0,0.505,0.0078534031413612
+dte,DTE Energy,DTE,energi,Utilities & power producers,1,Energy,2,0,2,supplier_only,0.0027787036551223,0.0012917803030925,0.0,0,355,20,0,18,20,1,0,1.0,1.0,5.55,0.0785340314136125
+duk,Duke Energy,DUK,energi,Utilities & power producers,1,Energy,2,3,5,both,0.0030153568176762,0.0035787869949081,9.669843901091311e-05,0,355,2,7,2,2,1,1,1.0,1.0,1.025,0.0785340314136125
+duol,Duolingo,DUOL,ai,AI software & productivity,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.0366492146596858
+dva,DaVita,DVA,medicin,Health insurers & care providers,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0018408394966084,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+dxcm,DexCom,DXCM,medicin,Diabetes & metabolic disease,1,Healthcare,1,0,1,supplier_only,0.0020661438988116,0.0012917803030925,0.0,0,355,5,0,2,3,1,0,0.0,0.0,0.995,0.0078534031413612
+echo,EchoStar,ECHO,ai,"Telecom, cable & towers",1,AI & Tech,1,2,3,both,0.0015671906310053,0.0200528181206504,6.907031357922365e-06,0,355,1,9,1,1,1,1,0.0,0.0,0.475,0.0235602094240837
+ed,Consolidated Edison,ED,energi,Utilities & power producers,1,Energy,0,1,1,customer_only,0.0013253335585337,0.0016578197654364,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0785340314136125
+efx,Equifax,EFX,finans,Exchanges & market data,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0020646705951627,0.0,0,355,0,80,0,0,0,1,0.0,0.0,0.0,0.0340314136125654
+eix,Edison International,EIX,energi,Utilities & power producers,1,Energy,0,1,1,customer_only,0.0013253335585337,0.0016578197654364,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0785340314136125
+elv,Elevance Health,ELV,medicin,Health insurers & care providers,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0117426452965774,0.0,0,355,0,84,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+enph,Enphase Energy,ENPH,energi,Solar & wind,1,Energy,1,1,2,both,0.0018886746449145,0.0015663098998505,6.907031357922365e-06,0,355,1,1,1,1,1,1,0.0,0.0,0.51,0.0104712041884816
+entg,Entegris,ENTG,ai,Semiconductor equipment & IP,1,AI & Tech,1,0,1,supplier_only,0.002897185933561,0.0012917803030925,0.0,0,355,79,0,2,5,1,0,0.0,0.6329113924050633,4.56,0.0261780104712041
+eqix,Equinix,EQIX,ai,Data centers,1,AI & Tech,4,1,5,both,0.0049854630889701,0.0016578197654364,0.0005111203204862,0,355,74,1,39,47,2,1,0.5,0.6891891891891891,16.18,0.0445026178010471
+eqt,EQT,EQT,energi,Oil & gas production,1,Energy,1,1,2,both,0.0021798087921337,0.0019964238960217,4.144218814753419e-05,0,355,3,2,3,3,1,1,0.0,0.6666666666666666,0.98,0.0209424083769633
+es,Eversource Energy,ES,energi,Utilities & power producers,1,Energy,0,1,1,customer_only,0.0013253335585337,0.0028344255455909,0.0,0,355,0,3,0,0,0,1,0.0,0.0,0.0,0.0785340314136125
+estc,Elastic,ESTC,forsvar,Detection & response,1,Defense & Space,0,3,3,customer_only,0.0013253335585337,0.0035693550909977,0.0,0,355,0,98,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+etn,Eaton,ETN,energi,Power equipment,1,Energy,1,0,1,supplier_only,0.0018464613563972,0.0012917803030925,0.0,0,355,2,0,2,2,1,0,1.0,1.0,0.78,0.013089005235602
+etr,Entergy,ETR,energi,Utilities & power producers,1,Energy,1,2,3,both,0.0014004457033845,0.0043115872080792,6.216328222130128e-05,0,355,1,10,1,1,1,2,1.0,1.0,0.52,0.0785340314136125
+evrg,Evergy,EVRG,energi,Utilities & power producers,1,Energy,2,0,2,supplier_only,0.0024369135616823,0.0012917803030925,0.0,0,355,19,0,17,19,1,0,1.0,1.0,4.865,0.0785340314136125
+ew,Edwards Lifesciences,EW,medicin,Medtech & devices,1,Healthcare,1,0,1,supplier_only,0.0034098447499877,0.0012917803030925,0.0,3,3,2,0,2,2,1,0,0.0,0.0,0.765,0.0209424083769633
+exc,Exelon,EXC,energi,Utilities & power producers,1,Energy,0,2,2,customer_only,0.0013253335585337,0.0018146938207267,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0785340314136125
+exe,Expand Energy,EXE,energi,Oil & gas production,1,Energy,0,1,1,customer_only,0.0013253335585337,0.0018408394966084,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0209424083769633
+f,Ford Motor,F,elbil,Automakers,1,EV & Mobility,0,9,9,customer_only,0.0013253335585337,0.0088577667532082,0.0,0,355,0,91,0,0,0,3,0.0,0.0,0.0,0.013089005235602
+fang,Diamondback Energy,FANG,energi,Oil & gas production,1,Energy,0,1,1,customer_only,0.0013253335585337,0.0018408394966084,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0209424083769633
+fcx,Freeport-McMoRan,FCX,raavarer,Mining & critical minerals,1,Raw Materials,0,3,3,customer_only,0.0013253335585337,0.0034813829858951,0.0,0,355,0,11,0,0,0,2,0.0,0.0,0.0,0.013089005235602
+fds,FactSet,FDS,finans,Exchanges & market data,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0020646705951627,0.0,0,355,0,80,0,0,0,1,0.0,0.0,0.0,0.0340314136125654
+fdx,FedEx,FDX,industri,"Rail, parcel & freight",1,Industrials,2,2,4,both,0.0087242777234339,0.0087845547626771,0.002755905511811,0,355,14,34,6,10,2,1,0.5,0.9285714285714286,2.425,0.0183246073298429
+fdxf,FedEx Freight,FDXF,industri,"Rail, parcel & freight",1,Industrials,0,1,1,customer_only,0.0013253335585337,0.0050257093060874,0.0,0,355,0,35,0,0,0,1,0.0,0.0,0.0,0.0183246073298429
+fe,FirstEnergy,FE,energi,Utilities & power producers,1,Energy,0,1,1,customer_only,0.0013253335585337,0.0014486543583828,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0785340314136125
+ferg,Ferguson Enterprises,FERG,industri,Distribution & rental,1,Industrials,0,1,1,customer_only,0.0013253335585337,0.0023898986901244,0.0,7,2,0,1,0,0,0,1,0.0,0.0,0.0,0.0078534031413612
+ffiv,F5,FFIV,ai,Data centers,1,AI & Tech,1,1,2,both,0.0020541004300125,0.0015663098998505,6.907031357922365e-05,0,355,18,1,16,17,1,1,0.0,0.6111111111111112,4.24,0.0445026178010471
+fico,Fair Isaac (FICO),FICO,finans,Exchanges & market data,1,Finance,1,0,1,supplier_only,0.0026914729859684,0.0012917803030925,0.0,0,355,2,0,2,2,1,0,0.0,0.0,0.64,0.0340314136125654
+fis,FIS,FIS,finans,Payment rails & networks,1,Finance,2,0,2,supplier_only,0.0027336862744857,0.0012917803030925,0.0,0,355,2,0,2,2,1,0,0.0,0.0,0.965,0.0235602094240837
+fisv,Fiserv,FISV,finans,Payment rails & networks,1,Finance,2,0,2,supplier_only,0.0046043600013567,0.0012917803030925,0.0,0,355,69,0,5,34,1,0,0.0,0.7681159420289855,6.83,0.0235602094240837
+fitb,Fifth Third Bancorp,FITB,finans,Banks,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0018408394966084,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+fix,Comfort Systems USA,FIX,ai,"Cooling, power & data center infrastructure",1,AI & Tech,0,2,2,customer_only,0.0013253335585337,0.0037991858759828,0.0,0,355,0,3,0,0,0,1,0.0,0.0,0.0,0.0104712041884816
+flex,Flex Ltd.,FLEX,ai,Devices & electronics manufacturing,1,AI & Tech,4,0,4,supplier_only,0.0060437037609286,0.0012917803030925,0.0,0,355,76,0,33,50,3,0,0.5,0.6842105263157895,14.22,0.0104712041884816
+fly,Firefly Aerospace,FLY,forsvar,Space industry & satellites,1,Defense & Space,2,0,2,supplier_only,0.0017186876305559,0.0012917803030925,0.0,0,355,79,0,3,4,1,0,0.0,0.7848101265822784,2.385,0.0209424083769633
+form,FormFactor,FORM,ai,Semiconductor equipment & IP,1,AI & Tech,1,0,1,supplier_only,0.0018489621704428,0.0012917803030925,0.0,0,355,78,0,4,34,1,0,0.0,0.6410256410256411,7.575,0.0261780104712041
+fslr,First Solar,FSLR,energi,Solar & wind,1,Energy,1,0,1,supplier_only,0.0026226018875967,0.0012917803030925,0.0,0,355,5,0,3,5,1,0,0.0,0.6,1.335,0.0104712041884816
+ftnt,Fortinet,FTNT,forsvar,"Identity, network & endpoint",1,Defense & Space,0,2,2,customer_only,0.0013253335585337,0.0021927220677488,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+gd,General Dynamics,GD,forsvar,Defense integrators,1,Defense & Space,0,5,5,customer_only,0.0013253335585337,0.0061700968093501,0.0,0,355,0,87,0,0,0,1,0.0,0.0,0.0,0.013089005235602
+gddy,GoDaddy,GDDY,ai,Cloud platforms,1,AI & Tech,0,3,3,customer_only,0.0013253335585337,0.0038945831859594,0.0,0,355,0,85,0,0,0,1,0.0,0.0,0.0,0.0209424083769633
+ge,GE Aerospace,GE,forsvar,Dual-use technology,1,Defense & Space,3,4,7,both,0.0028915130592413,0.0022460974727749,2.64769535387024e-05,0,355,78,4,5,10,1,2,0.0,0.7948717948717948,7.295,0.0157068062827225
+gehc,GE HealthCare,GEHC,medicin,Medtech & devices,1,Healthcare,1,0,1,supplier_only,0.001611565775205,0.0012917803030925,0.0,0,355,3,0,2,3,1,0,0.0,0.0,0.86,0.0209424083769633
+gen,Gen Digital,GEN,forsvar,"Identity, network & endpoint",1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0016441020995571,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+gev,GE Vernova,GEV,energi,Power equipment,1,Energy,5,2,7,both,0.0066973682897371,0.0025467727454146,0.0005134226642722,0,355,44,2,11,40,1,2,0.0,0.8636363636363636,8.285,0.013089005235602
+gild,Gilead Sciences,GILD,medicin,Biotech & innovation,1,Healthcare,4,0,4,supplier_only,0.003143743588251,0.0012917803030925,0.0,0,355,8,0,6,8,1,0,0.0,0.0,2.96,0.0261780104712041
+glw,Corning,GLW,ai,Data centers,1,AI & Tech,6,0,6,supplier_only,0.0044564273531332,0.0012917803030925,0.0,0,355,71,0,37,57,2,0,0.1666666666666666,0.647887323943662,16.4,0.0445026178010471
+gm,General Motors,GM,elbil,Automakers,1,EV & Mobility,0,9,9,customer_only,0.0013253335585337,0.0086915821758127,0.0,0,355,0,76,0,0,0,3,0.0,0.0,0.0,0.013089005235602
+gnrc,Generac,GNRC,energi,Power equipment,1,Energy,1,0,1,supplier_only,0.0025666729583487,0.0012917803030925,0.0,0,355,63,0,28,36,1,0,1.0,1.0,10.155,0.013089005235602
+gntx,Gentex,GNTX,elbil,Drivetrain & vehicle components,1,EV & Mobility,2,0,2,supplier_only,0.0015757073747029,0.0012917803030925,0.0,0,355,2,0,2,2,1,0,0.0,0.0,0.94,0.0157068062827225
+googl,Alphabet,GOOGL,ai,Cloud platforms,1,AI & Tech,15,14,29,both,0.0170685604419748,0.0136375455838994,0.0080724777823824,0,355,17,79,17,17,5,3,0.8,0.8235294117647058,8.215,0.0209424083769633
+gpc,Genuine Parts,GPC,elbil,Parts retail & used cars,1,EV & Mobility,0,1,1,customer_only,0.0013253335585337,0.0020646705951627,0.0,0,355,0,80,0,0,0,1,0.0,0.0,0.0,0.0052356020942408
+gpn,Global Payments,GPN,finans,Payment rails & networks,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0018408394966084,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+gs,Goldman Sachs,GS,finans,Investment banking & trading,1,Finance,1,4,5,both,0.0018886746449145,0.003816213316917,0.000438596491228,0,355,1,64,1,1,1,1,0.0,0.0,0.47,0.0078534031413612
+gsat,Globalstar,GSAT,forsvar,Space industry & satellites,1,Defense & Space,2,2,4,both,0.0027605995556363,0.0026095223675307,0.0008771929824561,0,355,65,2,31,51,1,1,1.0,0.8,11.875,0.0209424083769633
+gww,W. W. Grainger,GWW,industri,Distribution & rental,1,Industrials,0,1,1,customer_only,0.0013253335585337,0.0028824025824499,0.0,5,3,0,2,0,0,0,1,0.0,0.0,0.0,0.0078534031413612
+hal,Halliburton,HAL,energi,Oilfield services & equipment,1,Energy,2,0,2,supplier_only,0.0025646937026844,0.0012917803030925,0.0,0,355,21,0,4,19,1,0,0.0,0.8095238095238095,3.59,0.0078534031413612
+hca,HCA Healthcare,HCA,medicin,Health insurers & care providers,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0020646705951627,0.0,0,355,0,80,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+hei,HEICO,HEI,forsvar,Military platforms,1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0018408394966084,0.0,1,4,0,1,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+hii,Huntington Ingalls Industries,HII,forsvar,Military platforms,1,Defense & Space,1,1,2,both,0.001550669993086,0.0036690637293203,0.0005594695399917,0,355,1,85,1,1,1,1,0.0,0.0,0.505,0.0235602094240837
+hon,Honeywell,HON,forsvar,Dual-use technology,1,Defense & Space,2,0,2,supplier_only,0.0030153568176762,0.0012917803030925,0.0,1,4,2,0,2,2,2,0,0.5,0.5,1.065,0.0157068062827225
+hona,Honeywell Aerospace,HONA,forsvar,Military platforms,1,Defense & Space,6,0,6,supplier_only,0.003547022927108,0.0012917803030925,0.0,0,355,80,0,8,13,1,0,0.0,0.775,9.885,0.0235602094240837
+hood,Robinhood,HOOD,finans,Brokers & fintech,1,Finance,0,4,4,customer_only,0.0013253335585337,0.0036005103702526,0.0,0,355,0,84,0,0,0,1,0.0,0.0,0.0,0.0183246073298429
+hpe,HPE,HPE,ai,Data centers,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0015064279532139,0.0,0,355,0,8,0,0,0,1,0.0,0.0,0.0,0.0445026178010471
+hpq,HP,HPQ,ai,Devices & electronics manufacturing,1,AI & Tech,0,3,3,customer_only,0.0013253335585337,0.0037058030490162,0.0,0,355,0,14,0,0,0,1,0.0,0.0,0.0,0.0104712041884816
+hum,Humana,HUM,medicin,Health insurers & care providers,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0020646705951627,0.0,0,355,0,80,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+hwm,Howmet Aerospace,HWM,forsvar,Military platforms,1,Defense & Space,4,0,4,supplier_only,0.0026082562825521,0.0012917803030925,0.0,0,355,80,0,7,12,1,0,0.0,0.775,8.905,0.0235602094240837
+hxl,Hexcel,HXL,forsvar,Military platforms,1,Defense & Space,7,0,7,supplier_only,0.0041615791688277,0.0012917803030925,0.0,0,355,81,0,9,14,1,0,0.0,0.7654320987654321,11.705,0.0235602094240837
+ibkr,Interactive Brokers,IBKR,finans,Brokers & fintech,1,Finance,0,2,2,customer_only,0.0013253335585337,0.0023523859270917,0.0,0,355,0,82,0,0,0,1,0.0,0.0,0.0,0.0183246073298429
+ibm,IBM,IBM,ai,IT consultants & integrators,1,AI & Tech,1,1,2,both,0.0024520157312953,0.0015064279532139,5.525625086337892e-05,0,355,1,8,1,1,1,1,0.0,0.0,0.45,0.013089005235602
+ice,Intercontinental Exchange,ICE,finans,Exchanges & market data,1,Finance,6,0,6,supplier_only,0.0050128890662821,0.0012917803030925,0.0,0,355,7,0,7,7,1,0,0.0,0.0,3.34,0.0340314136125654
+idxx,IDEXX Laboratories,IDXX,medicin,Diagnostics,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0023598938874348,0.0,0,355,0,36,0,0,0,1,0.0,0.0,0.0,0.013089005235602
+ilmn,Illumina,ILMN,medicin,Life science tools,1,Healthcare,1,0,1,supplier_only,0.0029309302406415,0.0012917803030925,0.0,2,4,2,0,2,2,1,0,0.0,0.0,0.8,0.0183246073298429
+incy,Incyte,INCY,medicin,Biotech & innovation,1,Healthcare,1,0,1,supplier_only,0.0021827091591479,0.0012917803030925,0.0,0,355,8,0,4,6,1,0,0.0,0.0,1.72,0.0261780104712041
+intc,Intel,INTC,ai,Chips & accelerators,1,AI & Tech,3,6,9,both,0.0036955978441925,0.0069837997100438,0.0027970023483906,0,355,77,7,33,42,1,1,0.0,0.6493506493506493,12.935,0.0340314136125654
+intu,Intuit,INTU,ai,AI software & productivity,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.0366492146596858
+iqv,IQVIA Holdings,IQV,medicin,"Data, software & clinical research",1,Healthcare,1,0,1,supplier_only,0.0041870004052262,0.0012917803030925,0.0,0,355,15,0,3,8,1,0,1.0,0.3333333333333333,1.825,0.0052356020942408
+irdm,Iridium Communications,IRDM,forsvar,Space industry & satellites,1,Defense & Space,4,1,5,both,0.0054754431429592,0.0015114039804989,0.0001968503937007,0,355,100,1,13,48,2,1,0.5,0.8,10.61,0.0209424083769633
+isrg,Intuitive Surgical,ISRG,medicin,Medtech & devices,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0015064279532139,0.0,0,355,0,8,0,0,0,1,0.0,0.0,0.0,0.0209424083769633
+itri,Itron,ITRI,energi,Grid & electrification,1,Energy,3,0,3,supplier_only,0.0040576124134031,0.0012917803030925,0.0,0,355,4,0,4,4,1,0,0.0,0.0,1.885,0.0078534031413612
+ivz,Invesco,IVZ,finans,Asset & alternative managers,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0015663098998505,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+j,Jacobs Solutions,J,industri,"Water, waste & services",1,Industrials,1,0,1,supplier_only,0.0020541004300125,0.0012917803030925,0.0,0,355,18,0,16,17,1,0,1.0,0.9444444444444444,4.445,0.0104712041884816
+jbht,J.B. Hunt,JBHT,industri,"Rail, parcel & freight",1,Industrials,0,1,1,customer_only,0.0013253335585337,0.002701067488951,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0183246073298429
+jbl,Jabil,JBL,ai,Devices & electronics manufacturing,1,AI & Tech,3,0,3,supplier_only,0.0049151698569668,0.0012917803030925,0.0,0,355,87,0,33,58,1,0,0.0,0.6896551724137931,15.78,0.0104712041884816
+jci,Johnson Controls,JCI,industri,"Building products, HVAC & elevators",1,Industrials,1,0,1,supplier_only,0.0018886746449145,0.0012917803030925,0.0,0,355,1,0,1,1,1,0,1.0,1.0,0.48,0.013089005235602
+jkhy,Jack Henry & Associates,JKHY,finans,Payment rails & networks,1,Finance,0,2,2,customer_only,0.0013253335585337,0.0015136224014828,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+jnj,Johnson & Johnson,JNJ,medicin,Big pharma,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0015663098998505,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0183246073298429
+jpm,JPMorgan Chase,JPM,finans,Banks,1,Finance,2,4,6,both,0.0020764550070414,0.0033071618517829,0.0001450476585163,0,355,2,11,2,2,1,2,0.0,0.0,0.995,0.0261780104712041
+kd,Kyndryl,KD,ai,IT consultants & integrators,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0025723728211563,0.0,0,355,0,9,0,0,0,1,0.0,0.0,0.0,0.013089005235602
+key,KeyCorp,KEY,finans,Regional banks,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0020117522739181,0.0,0,355,0,63,0,0,0,1,0.0,0.0,0.0,0.0078534031413612
+keys,Keysight Technologies,KEYS,ai,Semiconductor equipment & IP,1,AI & Tech,2,0,2,supplier_only,0.002417514848534,0.0012917803030925,0.0,0,355,42,0,5,23,2,0,0.5,0.6190476190476191,5.69,0.0261780104712041
+kkr,KKR,KKR,finans,Asset & alternative managers,1,Finance,0,2,2,customer_only,0.0013253335585337,0.0030339572803756,0.0,0,355,0,36,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+klac,KLA,KLAC,ai,Semiconductor equipment & IP,1,AI & Tech,1,0,1,supplier_only,0.0018489621704428,0.0012917803030925,0.0,0,355,78,0,4,34,1,0,0.0,0.6410256410256411,7.09,0.0261780104712041
+kmi,Kinder Morgan,KMI,energi,"Pipelines, processing & refining",1,Energy,1,0,1,supplier_only,0.0019206022788709,0.0012917803030925,0.0,0,355,2,0,2,2,1,0,0.0,0.5,0.72,0.013089005235602
+krmn,Karman Space & Defense,KRMN,forsvar,Missiles & ammunition,1,Defense & Space,1,0,1,supplier_only,0.0014004457033845,0.0012917803030925,0.0,0,355,1,0,1,1,1,0,0.0,0.0,0.465,0.0026178010471204
+ktos,Kratos Defense,KTOS,forsvar,Drones & autonomous systems,1,Defense & Space,1,0,1,supplier_only,0.0014974029318594,0.0012917803030925,0.0,0,355,78,0,3,5,1,0,0.0,0.7948717948717948,3.26,0.0052356020942408
+lcid,Lucid Group,LCID,elbil,Automakers,1,EV & Mobility,0,2,2,customer_only,0.0013253335585337,0.0017198600395579,0.0,0,355,0,9,0,0,0,2,0.0,0.0,0.0,0.013089005235602
+ldos,Leidos,LDOS,forsvar,Communications & defense data,1,Defense & Space,1,2,3,both,0.0026435815350338,0.0027964647989275,0.0011327531426992,0,355,2,84,2,2,1,1,0.0,0.0,0.76,0.0078534031413612
+lea,Lear,LEA,elbil,Drivetrain & vehicle components,1,EV & Mobility,2,0,2,supplier_only,0.0015757073747029,0.0012917803030925,0.0,0,355,2,0,2,2,1,0,0.0,0.0,1.03,0.0157068062827225
+leu,Centrus Energy,LEU,energi,Nuclear energy & uranium,1,Energy,1,0,1,supplier_only,0.0025158709992081,0.0012917803030925,0.0,0,355,2,0,2,2,1,0,0.0,0.5,0.78,0.013089005235602
+lh,Labcorp,LH,medicin,Diagnostics,1,Healthcare,1,0,1,supplier_only,0.0018886746449145,0.0012917803030925,0.0,2,4,1,0,1,1,1,0,0.0,0.0,0.545,0.013089005235602
+lhx,L3Harris,LHX,forsvar,Defense integrators,1,Defense & Space,1,4,5,both,0.0014974029318594,0.0038138548288799,0.001153474236773,0,355,78,14,3,5,1,1,0.0,0.7948717948717948,2.35,0.013089005235602
+lii,Lennox International,LII,industri,"Building products, HVAC & elevators",1,Industrials,1,0,1,supplier_only,0.0018886746449145,0.0012917803030925,0.0,4,3,1,0,1,1,1,0,0.0,0.0,0.475,0.013089005235602
+lin,Linde plc,LIN,raavarer,Industrial gases & chemicals,1,Raw Materials,3,0,3,supplier_only,0.00339091754193,0.0012917803030925,0.0,0,355,3,0,3,3,2,0,0.3333333333333333,0.3333333333333333,1.405,0.0104712041884816
+lite,Lumentum,LITE,ai,Data centers,1,AI & Tech,4,0,4,supplier_only,0.0060284395753751,0.0012917803030925,0.0,0,355,114,0,37,83,1,0,0.0,0.6666666666666666,21.91,0.0445026178010471
+lly,Eli Lilly,LLY,medicin,Diabetes & metabolic disease,1,Healthcare,3,2,5,both,0.0020170614154893,0.0037030534893882,0.0020306672192291,0,355,7,64,5,7,1,1,0.0,0.0,2.65,0.0078534031413612
+lmt,Lockheed Martin,LMT,forsvar,Defense integrators,1,Defense & Space,0,15,15,customer_only,0.0013253335585337,0.0125194096786722,0.0,0,355,0,33,0,0,0,3,0.0,0.0,0.0,0.013089005235602
+lnt,Alliant Energy,LNT,energi,Utilities & power producers,1,Energy,1,0,1,supplier_only,0.0014004457033845,0.0012917803030925,0.0,0,355,1,0,1,1,1,0,1.0,1.0,0.49,0.0785340314136125
+lrcx,Lam Research,LRCX,ai,Semiconductor equipment & IP,1,AI & Tech,2,0,2,supplier_only,0.0104118184782596,0.0012917803030925,0.0,0,355,114,0,7,50,1,0,0.0,0.6666666666666666,18.825,0.0261780104712041
+lunr,Intuitive Machines,LUNR,forsvar,Space industry & satellites,1,Defense & Space,1,1,2,both,0.0016435754857051,0.0015114039804989,6.907031357922365e-06,0,355,79,1,2,4,1,1,0.0,0.7848101265822784,1.82,0.0209424083769633
+ma,Mastercard,MA,finans,Payment rails & networks,1,Finance,9,0,9,supplier_only,0.006564505109772,0.0012917803030925,0.0,0,355,12,0,12,12,1,0,0.0,0.0,5.205,0.0235602094240837
+mas,Masco,MAS,industri,"Building products, HVAC & elevators",1,Industrials,1,0,1,supplier_only,0.0024520157312953,0.0012917803030925,0.0,7,2,1,0,1,1,1,0,0.0,0.0,0.47,0.013089005235602
+mchp,Microchip Technology,MCHP,ai,Chips & accelerators,1,AI & Tech,1,0,1,supplier_only,0.0015192601558213,0.0012917803030925,0.0,0,355,20,0,3,18,1,0,0.0,0.7,3.51,0.0340314136125654
+mck,McKesson,MCK,medicin,Distribution & pharmacy infrastructure,1,Healthcare,1,8,9,both,0.0020201706223517,0.006854164173635,0.0005801906340654,0,355,2,78,2,2,1,1,0.0,0.0,0.7,0.0157068062827225
+mco,Moody’s,MCO,finans,Exchanges & market data,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0022478448307359,0.0,0,355,0,46,0,0,0,1,0.0,0.0,0.0,0.0340314136125654
+mdb,MongoDB,MDB,ai,"Data, analytics & enterprise AI",1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.013089005235602
+mdt,Medtronic,MDT,medicin,Medtech & devices,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0015064279532139,0.0,0,355,0,8,0,0,0,1,0.0,0.0,0.0,0.0209424083769633
+meta,Meta Platforms,META,ai,AI software & productivity,1,AI & Tech,0,15,15,customer_only,0.0013253335585337,0.0145549071521596,0.0,0,355,0,35,0,0,0,2,0.0,0.0,0.0,0.0366492146596858
+mlm,Martin Marietta Materials,MLM,raavarer,Construction materials & coatings,1,Raw Materials,1,0,1,supplier_only,0.0023618014168315,0.0012917803030925,0.0,0,355,18,0,16,18,1,0,1.0,1.0,4.46,0.0078534031413612
+mmm,3M,MMM,industri,Components & automation,1,Industrials,2,1,3,both,0.0125181512163734,0.0037421369830917,6.907031357922365e-06,5,3,2,1,2,2,2,1,0.5,0.5,1.015,0.0157068062827225
+mod,Modine Manufacturing,MOD,ai,"Cooling, power & data center infrastructure",1,AI & Tech,3,0,3,supplier_only,0.0047033283349755,0.0012917803030925,0.0,0,355,33,0,9,13,1,0,1.0,0.7272727272727273,5.64,0.0104712041884816
+mog,Moog,MOG.A,forsvar,Military platforms,1,Defense & Space,3,0,3,supplier_only,0.0028915130592413,0.0012917803030925,0.0,0,355,78,0,5,10,1,0,0.0,0.7948717948717948,6.635,0.0235602094240837
+mos,Mosaic,MOS,raavarer,Fertilizers,1,Raw Materials,0,2,2,customer_only,0.0013253335585337,0.0035175796558567,0.0,0,355,0,10,0,0,0,2,0.0,0.0,0.0,0.0052356020942408
+mp,MP Materials,MP,raavarer,Mining & critical minerals,1,Raw Materials,2,0,2,supplier_only,0.0016444470639059,0.0012917803030925,0.0,0,355,21,0,4,19,2,0,1.0,1.0,3.24,0.013089005235602
+mpwr,Monolithic Power,MPWR,ai,Chips & accelerators,1,AI & Tech,1,0,1,supplier_only,0.0042347040334089,0.0012917803030925,0.0,0,355,111,0,19,78,1,0,0.0,0.6846846846846847,16.63,0.0340314136125654
+mrcy,Mercury Systems,MRCY,forsvar,"Radar, sensors & electronics",1,Defense & Space,4,2,6,both,0.0021488610638702,0.0017268364919773,0.0010567757977621,0,355,80,9,5,7,1,1,0.0,0.775,7.325,0.0078534031413612
+mrk,Merck & Co.,MRK,medicin,Big pharma,1,Healthcare,2,0,2,supplier_only,0.001730829198818,0.0012917803030925,0.0,0,355,6,0,4,6,1,0,0.0,0.0,1.51,0.0183246073298429
+mrna,Moderna,MRNA,medicin,Biotech & innovation,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0023598938874348,0.0,0,355,0,36,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+mrvl,Marvell,MRVL,ai,Chips & accelerators,1,AI & Tech,2,0,2,supplier_only,0.0036031408166466,0.0012917803030925,0.0,0,355,63,0,42,50,1,0,0.0,0.7142857142857143,14.22,0.0340314136125654
+ms,Morgan Stanley,MS,finans,Investment banking & trading,1,Finance,1,1,2,both,0.0018886746449145,0.0014748000342645,3.4535156789611825e-06,0,355,1,1,1,1,1,1,0.0,0.0,0.525,0.0078534031413612
+msci,MSCI,MSCI,finans,Exchanges & market data,1,Finance,1,0,1,supplier_only,0.0015131139206606,0.0012917803030925,0.0,0,355,1,0,1,1,1,0,0.0,0.0,0.53,0.0340314136125654
+msft,Microsoft,MSFT,ai,Cloud platforms,1,AI & Tech,15,16,31,both,0.0137158413181878,0.0168696839915705,0.0042900722935948,0,355,17,45,16,17,5,3,0.6,0.6470588235294118,7.845,0.0209424083769633
+msi,Motorola Solutions,MSI,forsvar,Dual-use technology,1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0020646705951627,0.0,0,355,0,80,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+mtz,MasTec,MTZ,energi,Grid & electrification,1,Energy,1,0,1,supplier_only,0.0015671906310053,0.0012917803030925,0.0,0,355,2,0,2,2,1,0,1.0,1.0,0.74,0.0078534031413612
+mu,Micron,MU,ai,Chips & accelerators,1,AI & Tech,2,1,3,both,0.0100720086797104,0.0018408394966084,0.0004213289128332,0,355,112,1,20,79,1,1,0.0,0.6785714285714286,29.495,0.0340314136125654
+nbix,Neurocrine Biosciences,NBIX,medicin,Biotech & innovation,1,Healthcare,1,0,1,supplier_only,0.0030400847597622,0.0012917803030925,0.0,0,355,8,0,4,6,1,0,0.0,0.0,1.79,0.0261780104712041
+ncno,nCino,NCNO,finans,Brokers & fintech,1,Finance,3,1,4,both,0.0047053800768186,0.0025407895378738,0.0012847078325735,0,355,3,62,3,3,1,1,0.0,0.0,1.625,0.0183246073298429
+ndaq,Nasdaq,NDAQ,finans,Exchanges & market data,1,Finance,2,1,3,both,0.002008403272251,0.0018404002712842,0.0008610765759543,0,355,3,60,3,3,1,1,0.0,0.0,1.295,0.0340314136125654
+nee,NextEra Energy,NEE,energi,Utilities & power producers,1,Energy,2,3,5,both,0.004577844199985,0.0043450723755072,0.0001381406271584,0,355,4,8,4,4,1,2,1.0,0.75,1.38,0.0785340314136125
+nem,Newmont,NEM,raavarer,Mining & critical minerals,1,Raw Materials,1,1,2,both,0.0017666422715061,0.0018945276129948,0.0001450476585163,0,355,3,7,3,3,1,1,1.0,1.0,0.935,0.013089005235602
+net,Cloudflare,NET,forsvar,"Identity, network & endpoint",1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0023898986901244,0.0,8,2,0,1,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+ni,NiSource,NI,energi,Utilities & power producers,1,Energy,2,0,2,supplier_only,0.0036031408166466,0.0012917803030925,0.0,0,355,63,0,42,50,1,0,1.0,1.0,14.74,0.0785340314136125
+noc,Northrop Grumman,NOC,forsvar,Defense integrators,1,Defense & Space,2,6,8,both,0.0018216306675067,0.0034839034504195,0.0006803425887553,0,355,77,17,4,9,1,1,0.0,0.8051948051948052,6.505,0.013089005235602
+now,ServiceNow,NOW,ai,AI software & productivity,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0022478448307359,0.0,0,355,0,46,0,0,0,1,0.0,0.0,0.0,0.0366492146596858
+nrg,NRG Energy,NRG,energi,Utilities & power producers,1,Energy,0,2,2,customer_only,0.0013253335585337,0.0022738360646388,0.0,0,355,0,4,0,0,0,1,0.0,0.0,0.0,0.0785340314136125
+nsc,Norfolk Southern,NSC,industri,"Rail, parcel & freight",1,Industrials,1,1,2,both,0.0024520157312953,0.0016578197654364,6.907031357922365e-06,0,355,1,1,1,1,1,1,0.0,0.0,0.465,0.0183246073298429
+ntap,NetApp,NTAP,ai,Data centers,1,AI & Tech,2,0,2,supplier_only,0.0024296611542664,0.0012917803030925,0.0,0,355,19,0,17,18,1,0,0.0,0.5789473684210527,4.99,0.0445026178010471
+ntra,Natera,NTRA,medicin,Diagnostics,1,Healthcare,1,1,2,both,0.0018886746449145,0.0023898986901244,6.907031357922365e-06,2,4,1,1,1,1,1,1,0.0,0.0,0.475,0.013089005235602
+ntrs,Northern Trust,NTRS,finans,Banks,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0014748000342645,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+nue,Nucor,NUE,raavarer,Steel & specialty metals,1,Raw Materials,2,2,4,both,0.0027477887956814,0.0042307625395368,0.0001588617212322,0,355,4,8,3,4,2,1,1.0,0.75,1.425,0.0104712041884816
+nvda,Nvidia,NVDA,ai,Chips & accelerators,1,AI & Tech,18,6,24,both,0.0205331985377331,0.0045449824665501,0.0034801077496891,0,355,110,7,77,86,4,1,0.3333333333333333,0.6909090909090909,33.32,0.0340314136125654
+nxt,Nextpower,NXT,energi,Solar & wind,1,Energy,0,1,1,customer_only,0.0013253335585337,0.0039599765094096,0.0,0,355,0,10,0,0,0,1,0.0,0.0,0.0,0.0104712041884816
+oke,Oneok,OKE,energi,"Pipelines, processing & refining",1,Energy,2,0,2,supplier_only,0.0033012099722071,0.0012917803030925,0.0,0,355,9,0,5,7,1,0,0.0,0.5555555555555556,2.07,0.013089005235602
+oklo,Oklo,OKLO,energi,Nuclear energy & uranium,1,Energy,1,1,2,both,0.0014004457033845,0.0023898986901244,6.907031357922365e-06,0,355,1,1,1,1,1,1,1.0,1.0,0.43,0.013089005235602
+okta,Okta,OKTA,forsvar,"Identity, network & endpoint",1,Defense & Space,1,0,1,supplier_only,0.0024520157312953,0.0012917803030925,0.0,8,2,1,0,1,1,1,0,0.0,0.0,0.505,0.0261780104712041
+oln,Olin,OLN,raavarer,Industrial gases & chemicals,1,Raw Materials,1,0,1,supplier_only,0.0018886746449145,0.0012917803030925,0.0,0,355,1,0,1,1,1,0,0.0,0.0,0.51,0.0104712041884816
+on,ON Semiconductor,ON,elbil,Battery cells & power chips,1,EV & Mobility,1,0,1,supplier_only,0.0019418873681752,0.0012917803030925,0.0,0,355,2,0,2,2,1,0,0.0,0.0,0.765,0.0104712041884816
+orcl,Oracle,ORCL,ai,Cloud platforms,1,AI & Tech,1,5,6,both,0.0024520157312953,0.0031909943413531,8.288437629506838e-05,0,355,1,12,1,1,1,3,1.0,1.0,0.51,0.0209424083769633
+oxy,Occidental Petroleum,OXY,energi,Oil & gas production,1,Energy,3,0,3,supplier_only,0.0036710005540815,0.0012917803030925,0.0,0,355,74,0,39,47,2,0,1.0,0.9864864864864864,14.37,0.0209424083769633
+p,Everpure,P,ai,Data centers,1,AI & Tech,1,0,1,supplier_only,0.0014004457033845,0.0012917803030925,0.0,0,355,1,0,1,1,1,0,0.0,0.0,0.525,0.0445026178010471
+panw,Palo Alto Networks,PANW,forsvar,"Identity, network & endpoint",1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0020646705951627,0.0,0,355,0,80,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+pcar,Paccar,PCAR,industri,"Machinery, engines & locomotives",1,Industrials,1,4,5,both,0.0024520157312953,0.0044475684185628,3.4535156789611825e-05,0,355,1,5,1,1,1,3,0.0,0.0,0.48,0.0157068062827225
+pcg,PG&E,PCG,energi,Utilities & power producers,1,Energy,0,1,1,customer_only,0.0013253335585337,0.0015052123894365,0.0,0,355,0,9,0,0,0,1,0.0,0.0,0.0,0.0785340314136125
+pfe,Pfizer,PFE,medicin,Big pharma,1,Healthcare,4,1,5,both,0.003143743588251,0.0023598938874348,0.0014573836165216,0,355,8,36,6,8,1,1,0.0,0.0,2.84,0.0183246073298429
+ph,Parker Hannifin,PH,industri,Components & automation,1,Industrials,2,1,3,both,0.0018216306675067,0.0014486543583828,2.3023437859741216e-06,0,355,77,1,4,9,1,1,1.0,0.948051948051948,5.71,0.0157068062827225
+pltr,Palantir,PLTR,ai,"Data, analytics & enterprise AI",1,AI & Tech,1,1,2,both,0.0025584411778167,0.0018404002712842,0.0007666804807293,0,355,2,60,2,2,1,1,1.0,1.0,0.82,0.013089005235602
+pnc,PNC Financial,PNC,finans,Banks,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0013916092473681,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+pnw,Pinnacle West Capital,PNW,energi,Utilities & power producers,1,Energy,1,0,1,supplier_only,0.0017008942827876,0.0012917803030925,0.0,0,355,1,0,1,1,1,0,1.0,1.0,0.505,0.0785340314136125
+podd,Insulet,PODD,medicin,Diabetes & metabolic disease,1,Healthcare,1,3,4,both,0.0026142416701827,0.0045861354641881,8.288437629506838e-05,0,355,4,3,2,3,1,1,0.0,0.0,0.9,0.0078534031413612
+ppl,PPL,PPL,energi,Utilities & power producers,1,Energy,0,1,1,customer_only,0.0013253335585337,0.0017247768711228,0.0,0,355,0,3,0,0,0,1,0.0,0.0,0.0,0.0785340314136125
+psx,Phillips 66,PSX,energi,"Pipelines, processing & refining",1,Energy,0,1,1,customer_only,0.0013253335585337,0.0016578197654364,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.013089005235602
+ptc,PTC,PTC,ai,AI software & productivity,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.0366492146596858
+pwr,Quanta Services,PWR,energi,Grid & electrification,1,Energy,7,0,7,supplier_only,0.0078993792352087,0.0012917803030925,0.0,0,355,14,0,12,14,1,0,0.0,0.3571428571428571,5.1,0.0078534031413612
+pypl,PayPal,PYPL,finans,Payment rails & networks,1,Finance,0,3,3,customer_only,0.0013253335585337,0.00203524626324,0.0,0,355,0,4,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+q,Qnity Electronics,Q,ai,Semiconductor equipment & IP,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0023898986901244,0.0,6,2,0,1,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+qcom,Qualcomm,QCOM,ai,Chips & accelerators,1,AI & Tech,3,3,6,both,0.0035890947135042,0.0031219776148123,0.0005801906340654,0,355,40,3,21,37,2,1,0.3333333333333333,0.625,8.37,0.0340314136125654
+qlys,Qualys,QLYS,forsvar,Detection & response,1,Defense & Space,2,0,2,supplier_only,0.0023055768832053,0.0012917803030925,0.0,0,355,3,0,3,3,1,0,1.0,1.0,1.31,0.0157068062827225
+qs,QuantumScape,QS,elbil,Battery cells & power chips,1,EV & Mobility,0,1,1,customer_only,0.0013253335585337,0.0014748000342645,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0104712041884816
+rbc,RBC Bearings,RBC,industri,Components & automation,1,Industrials,1,0,1,supplier_only,0.0017465185226559,0.0012917803030925,0.0,0,355,76,0,3,8,1,0,1.0,0.9473684210526316,3.9,0.0157068062827225
+rbrk,Rubrik,RBRK,forsvar,Detection & response,1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0018408394966084,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+rddt,Reddit,RDDT,ai,AI software & productivity,1,AI & Tech,1,2,3,both,0.0023618014168315,0.0026132905633544,0.0043307086614173,0,355,17,79,15,17,1,1,0.0,0.8235294117647058,3.945,0.0366492146596858
+regn,Regeneron,REGN,medicin,Biotech & innovation,1,Healthcare,2,1,3,both,0.001730829198818,0.0033234050866042,8.288437629506838e-05,0,355,6,2,4,6,1,1,0.0,0.0,1.725,0.0261780104712041
+rivn,Rivian Automotive,RIVN,elbil,Automakers,1,EV & Mobility,1,1,2,both,0.0025666729583487,0.0015052123894365,0.0004213289128332,0,355,63,9,28,36,1,1,1.0,0.9365079365079364,9.835,0.013089005235602
+rjf,Raymond James Financial,RJF,finans,Brokers & fintech,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0014748000342645,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0183246073298429
+rklb,Rocket Lab,RKLB,forsvar,Space industry & satellites,1,Defense & Space,1,0,1,supplier_only,0.0024987792231295,0.0012917803030925,0.0,0,355,66,0,3,32,1,0,0.0,0.7878787878787878,6.3,0.0209424083769633
+rok,Rockwell Automation,ROK,energi,Power equipment,1,Energy,0,1,1,customer_only,0.0013253335585337,0.0022478448307359,0.0,0,355,0,46,0,0,0,1,0.0,0.0,0.0,0.013089005235602
+rop,Roper Technologies,ROP,industri,Components & automation,1,Industrials,0,2,2,customer_only,0.0013253335585337,0.0027964647989275,0.0,0,355,0,84,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+rpd,Rapid7,RPD,forsvar,Detection & response,1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+rsg,Republic Services,RSG,industri,"Water, waste & services",1,Industrials,0,1,1,customer_only,0.0013253335585337,0.0050726233325,0.0,0,355,0,6,0,0,0,1,0.0,0.0,0.0,0.0104712041884816
+rtx,RTX,RTX,forsvar,Defense integrators,1,Defense & Space,2,9,11,both,0.0018216306675067,0.0074108876075446,0.0028618133259658,0,355,77,22,4,9,1,2,0.0,0.8051948051948052,6.13,0.013089005235602
+run,Sunrun,RUN,energi,Solar & wind,1,Energy,0,2,2,customer_only,0.0013253335585337,0.0028367073755883,0.0,0,355,0,11,0,0,0,2,0.0,0.0,0.0,0.0104712041884816
+rvty,Revvity,RVTY,medicin,Life science tools,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.003237540146355,0.0,0,355,0,34,0,0,0,1,0.0,0.0,0.0,0.0183246073298429
+s,SentinelOne,S,forsvar,"Identity, network & endpoint",1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+sail,SailPoint,SAIL,forsvar,"Identity, network & endpoint",1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+sbac,SBA Communications,SBAC,ai,"Telecom, cable & towers",1,AI & Tech,3,0,3,supplier_only,0.0025965511005614,0.0012917803030925,0.0,0,355,6,0,6,6,1,0,0.0,0.0,2.89,0.0235602094240837
+schw,Charles Schwab,SCHW,finans,Brokers & fintech,1,Finance,0,4,4,customer_only,0.0013253335585337,0.0024265026363588,0.0,0,355,0,4,0,0,0,1,0.0,0.0,0.0,0.0183246073298429
+shw,Sherwin-Williams,SHW,raavarer,Construction materials & coatings,1,Raw Materials,1,0,1,supplier_only,0.0018886746449145,0.0012917803030925,0.0,0,355,1,0,1,1,1,0,1.0,1.0,0.485,0.0078534031413612
+slb,SLB,SLB,energi,Oilfield services & equipment,1,Energy,1,0,1,supplier_only,0.0021745277994454,0.0012917803030925,0.0,0,355,8,0,4,6,1,0,0.0,0.625,1.67,0.0078534031413612
+smci,Super Micro,SMCI,ai,Data centers,1,AI & Tech,2,0,2,supplier_only,0.0030340981354245,0.0012917803030925,0.0,0,355,20,0,3,18,2,0,0.5,0.6,3.0,0.0445026178010471
+smr,NuScale Power,SMR,energi,Nuclear energy & uranium,1,Energy,0,2,2,customer_only,0.0013253335585337,0.0029389578836403,0.0,1,4,0,2,0,0,0,2,0.0,0.0,0.0,0.013089005235602
+snow,Snowflake,SNOW,ai,"Data, analytics & enterprise AI",1,AI & Tech,0,2,2,customer_only,0.0013253335585337,0.0027964647989275,0.0,0,355,0,84,0,0,0,1,0.0,0.0,0.0,0.013089005235602
+snps,Synopsys,SNPS,ai,Semiconductor equipment & IP,1,AI & Tech,2,0,2,supplier_only,0.004758332645318,0.0012917803030925,0.0,0,355,112,0,20,79,1,0,0.0,0.6785714285714286,21.925,0.0261780104712041
+so,Southern Company,SO,energi,Utilities & power producers,1,Energy,0,1,1,customer_only,0.0013253335585337,0.0014486543583828,0.0,0,355,0,1,0,0,0,1,0.0,0.0,0.0,0.0785340314136125
+solv,Solventum,SOLV,medicin,Medtech & devices,1,Healthcare,1,1,2,both,0.0118184500442239,0.0028824025824499,0.0,5,3,2,1,2,2,1,1,1.0,1.0,0.7,0.0209424083769633
+spacex,SpaceX,NO_TICKER,forsvar,Space industry & satellites,0,Defense & Space,5,0,5,supplier_only,0.0118656749346449,0.0012917803030925,0.0,0,355,112,0,16,56,1,0,0.0,0.7678571428571429,17.845,0.0209424083769633
+spgi,S&P Global,SPGI,finans,Exchanges & market data,1,Finance,6,0,6,supplier_only,0.0045247595726487,0.0012917803030925,0.0,0,355,8,0,8,8,1,0,0.0,0.0,3.75,0.0340314136125654
+sre,Sempra,SRE,energi,Utilities & power producers,1,Energy,2,1,3,both,0.0039812425934665,0.0016578197654364,4.144218814753419e-05,0,355,6,1,4,6,1,1,0.0,0.3333333333333333,1.81,0.0785340314136125
+ssnc,SS&C Technologies,SSNC,finans,Exchanges & market data,1,Finance,3,0,3,supplier_only,0.0030153568176762,0.0012917803030925,0.0,0,355,3,0,3,3,1,0,0.0,0.0,1.52,0.0340314136125654
+ste,Steris,STE,medicin,Medtech & devices,1,Healthcare,1,0,1,supplier_only,0.0020661438988116,0.0012917803030925,0.0,0,355,5,0,2,3,1,0,0.0,0.0,0.99,0.0209424083769633
+stld,Steel Dynamics,STLD,raavarer,Steel & specialty metals,1,Raw Materials,1,1,2,both,0.0024520157312953,0.0031386625465975,6.216328222130128e-05,0,355,1,9,1,1,1,1,1.0,1.0,0.485,0.0104712041884816
+stt,State Street,STT,finans,Banks,1,Finance,5,0,5,supplier_only,0.0044237095336282,0.0012917803030925,0.0,0,355,5,0,5,5,1,0,0.0,0.0,2.515,0.0261780104712041
+swks,Skyworks Solutions,SWKS,ai,Chips & accelerators,1,AI & Tech,2,0,2,supplier_only,0.0020826012422021,0.0012917803030925,0.0,0,355,21,0,4,19,1,0,0.0,0.6666666666666666,3.33,0.0340314136125654
+syf,Synchrony Financial,SYF,finans,Consumer lenders & card issuers,1,Finance,3,1,4,both,0.0031944100900155,0.0018408394966084,0.0004627711009807,0,355,67,1,32,40,2,1,0.6666666666666666,0.7910447761194029,12.235,0.0052356020942408
+t,AT&T,T,ai,"Telecom, cable & towers",1,AI & Tech,1,7,8,both,0.0019914811424434,0.0212182548298451,3.798867246857301e-05,0,355,1,9,1,1,1,3,0.0,0.0,0.54,0.0235602094240837
+tdc,Teradata,TDC,ai,"Data, analytics & enterprise AI",1,AI & Tech,0,3,3,customer_only,0.0013253335585337,0.0031055902476492,0.0,0,355,0,16,0,0,0,1,0.0,0.0,0.0,0.013089005235602
+tdg,TransDigm Group,TDG,forsvar,Dual-use technology,1,Defense & Space,1,0,1,supplier_only,0.0017465185226559,0.0012917803030925,0.0,0,355,76,0,3,8,1,0,0.0,0.8157894736842105,5.42,0.0157068062827225
+tdy,Teledyne Technologies,TDY,forsvar,Dual-use technology,1,Defense & Space,2,1,3,both,0.0020046225826445,0.0018408394966084,0.0005387484459179,0,355,78,1,5,10,1,1,0.0,0.7948717948717948,6.205,0.0157068062827225
+tech,Bio-Techne,TECH,medicin,Life science tools,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0023598938874348,0.0,0,355,0,36,0,0,0,1,0.0,0.0,0.0,0.0183246073298429
+tenb,Tenable,TENB,forsvar,Detection & response,1,Defense & Space,0,2,2,customer_only,0.0013253335585337,0.0027964647989275,0.0,0,355,0,84,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+ter,Teradyne,TER,ai,Semiconductor equipment & IP,1,AI & Tech,1,0,1,supplier_only,0.0023424027036832,0.0012917803030925,0.0,0,355,41,0,4,22,1,0,0.0,0.6097560975609756,4.965,0.0261780104712041
+tfc,Truist Financial,TFC,finans,Regional banks,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0020117522739181,0.0,0,355,0,63,0,0,0,1,0.0,0.0,0.0,0.0078534031413612
+tln,Talen Energy,TLN,energi,Utilities & power producers,1,Energy,1,0,1,supplier_only,0.0025666729583487,0.0012917803030925,0.0,0,355,63,0,28,36,1,0,1.0,1.0,9.705,0.0785340314136125
+tmo,Thermo Fisher Scientific,TMO,medicin,Life science tools,1,Healthcare,4,1,5,both,0.0073779602967395,0.0050257093060874,0.0023691117557673,0,355,12,35,8,10,1,1,0.0,0.0,3.285,0.0183246073298429
+tmus,T-Mobile US,TMUS,ai,"Telecom, cable & towers",1,AI & Tech,3,3,6,both,0.0027426025909511,0.0023898986901244,3.108164111065064e-05,0,355,4,3,4,4,1,1,0.0,0.0,1.76,0.0235602094240837
+tpl,Texas Pacific Land,TPL,energi,Oil & gas production,1,Energy,1,0,1,supplier_only,0.0017618953616305,0.0012917803030925,0.0,0,355,19,0,2,17,1,0,0.0,0.8947368421052632,2.445,0.0209424083769633
+trgp,Targa Resources,TRGP,energi,"Pipelines, processing & refining",1,Energy,2,0,2,supplier_only,0.0027378688858262,0.0012917803030925,0.0,0,355,9,0,5,7,1,0,0.0,0.5555555555555556,2.11,0.013089005235602
+trmb,Trimble,TRMB,ai,AI software & productivity,1,AI & Tech,1,1,2,both,0.0025343905664868,0.0016578197654364,0.0001450476585163,0,355,30,1,6,10,1,1,1.0,0.7333333333333333,2.8,0.0366492146596858
+trow,T. Rowe Price,TROW,finans,Asset & alternative managers,1,Finance,0,2,2,customer_only,0.0013253335585337,0.0017859335772568,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0235602094240837
+tru,TransUnion,TRU,finans,Exchanges & market data,1,Finance,1,1,2,both,0.0016070041017241,0.0023898986901244,6.907031357922365e-06,0,355,1,1,1,1,1,1,0.0,0.0,0.515,0.0340314136125654
+tsla,Tesla,TSLA,elbil,Automakers,1,EV & Mobility,6,1,7,both,0.006011095223662,0.0015064279532139,0.0001830363309849,0,355,67,8,7,34,2,1,0.3333333333333333,0.9104477611940298,7.545,0.013089005235602
+tt,Trane Technologies,TT,industri,"Building products, HVAC & elevators",1,Industrials,1,1,2,both,0.0018886746449145,0.0016578197654364,6.907031357922365e-06,0,355,1,1,1,1,1,1,1.0,1.0,0.525,0.013089005235602
+twlo,Twilio,TWLO,ai,AI software & productivity,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.0366492146596858
+txn,Texas Instruments,TXN,ai,Chips & accelerators,1,AI & Tech,1,0,1,supplier_only,0.0015192601558213,0.0012917803030925,0.0,0,355,20,0,3,18,1,0,0.0,0.7,3.16,0.0340314136125654
+txt,Textron,TXT,forsvar,Military platforms,1,Defense & Space,1,4,5,both,0.0050338001170802,0.0026341735179848,0.0002072109407376,0,355,15,7,3,7,1,1,1.0,1.0,1.855,0.0235602094240837
+tyl,Tyler Technologies,TYL,ai,AI software & productivity,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.0366492146596858
+uhs,Universal Health Services,UHS,medicin,Health insurers & care providers,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0040044184958455,0.0,0,355,0,13,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+unh,UnitedHealth,UNH,medicin,Distribution & pharmacy infrastructure,1,Healthcare,0,2,2,customer_only,0.0013253335585337,0.0044215234736361,0.0,2,4,0,3,0,0,0,1,0.0,0.0,0.0,0.0157068062827225
+unp,Union Pacific,UNP,industri,"Rail, parcel & freight",1,Industrials,1,2,3,both,0.0019206022788709,0.0022605670753388,0.0001036054703688,0,355,2,8,2,2,1,1,1.0,1.0,0.795,0.0183246073298429
+ups,United Parcel Service,UPS,industri,"Rail, parcel & freight",1,Industrials,3,2,5,both,0.0056401971132796,0.0068664729700613,0.0094597550306211,0,355,66,33,32,40,3,1,1.0,0.9848484848484848,11.595,0.0183246073298429
+usar,USA Rare Earth,USAR,raavarer,Mining & critical minerals,1,Raw Materials,0,1,1,customer_only,0.0013253335585337,0.0028129360629275,0.0,0,355,0,8,0,0,0,1,0.0,0.0,0.0,0.013089005235602
+usb,U.S. Bancorp,USB,finans,Banks,1,Finance,1,2,3,both,0.0024520157312953,0.0015136224014828,1.381406271584473e-05,0,355,1,2,1,1,1,1,0.0,0.0,0.495,0.0261780104712041
+uthr,United Therapeutics,UTHR,medicin,Biotech & innovation,1,Healthcare,2,0,2,supplier_only,0.0027150076861697,0.0012917803030925,0.0,0,355,4,0,4,4,1,0,0.0,0.0,1.39,0.0261780104712041
+v,Visa,V,finans,Payment rails & networks,1,Finance,11,0,11,supplier_only,0.0074095167393432,0.0012917803030925,0.0,0,355,14,0,14,14,1,0,0.0,0.0,6.405,0.0235602094240837
+vc,Visteon,VC,elbil,Drivetrain & vehicle components,1,EV & Mobility,2,0,2,supplier_only,0.0015757073747029,0.0012917803030925,0.0,0,355,2,0,2,2,1,0,0.0,0.0,1.03,0.0157068062827225
+veev,Veeva Systems,VEEV,medicin,"Data, software & clinical research",1,Healthcare,2,2,4,both,0.0033093913319096,0.0030894095060655,0.0027904406686006,0,355,9,62,5,7,1,1,0.0,0.0,2.445,0.0052356020942408
+virt,Virtu Financial,VIRT,finans,Investment banking & trading,1,Finance,2,0,2,supplier_only,0.0018886746449145,0.0012917803030925,0.0,0,355,2,0,2,2,1,0,0.0,0.0,1.025,0.0078534031413612
+vlto,Veralto,VLTO,industri,"Water, waste & services",1,Industrials,1,0,1,supplier_only,0.0024520157312953,0.0012917803030925,0.0,9,2,1,0,1,1,1,0,1.0,1.0,0.475,0.0104712041884816
+vmc,Vulcan Materials,VMC,raavarer,Construction materials & coatings,1,Raw Materials,0,1,1,customer_only,0.0013253335585337,0.0019964238960217,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0078534031413612
+vrns,Varonis Systems,VRNS,forsvar,"Identity, network & endpoint",1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0022478448307359,0.0,0,355,0,46,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+vrsn,Verisign,VRSN,ai,Cloud platforms,1,AI & Tech,1,0,1,supplier_only,0.0017008942827876,0.0012917803030925,0.0,0,355,1,0,1,1,1,0,0.0,0.0,0.535,0.0209424083769633
+vrt,Vertiv,VRT,ai,"Cooling, power & data center infrastructure",1,AI & Tech,1,0,1,supplier_only,0.0024520157312953,0.0012917803030925,0.0,10,2,1,0,1,1,1,0,0.0,0.0,0.475,0.0104712041884816
+vrtx,Vertex Pharmaceuticals,VRTX,medicin,Biotech & innovation,1,Healthcare,2,0,2,supplier_only,0.0022348447848552,0.0012917803030925,0.0,0,355,5,0,4,5,1,0,0.0,0.0,1.745,0.0261780104712041
+vsat,Viasat,VSAT,forsvar,Space industry & satellites,1,Defense & Space,3,1,4,both,0.0020797347274953,0.0015114039804989,7.597734493714602e-05,0,355,78,1,5,10,1,1,0.0,0.7948717948717948,6.82,0.0209424083769633
+vst,Vistra,VST,energi,Utilities & power producers,1,Energy,1,1,2,both,0.0014004457033845,0.0018408394966084,6.907031357922365e-06,0,355,1,1,1,1,1,1,1.0,1.0,0.485,0.0785340314136125
+vtrs,Viatris,VTRS,medicin,Big pharma,1,Healthcare,1,0,1,supplier_only,0.0015161550363145,0.0012917803030925,0.0,0,355,3,0,2,3,1,0,0.0,0.0,0.83,0.0183246073298429
+vz,Verizon,VZ,ai,"Telecom, cable & towers",1,AI & Tech,2,7,9,both,0.0020764550070414,0.00558712091282,0.0001174195330846,0,355,2,13,2,2,1,4,0.0,0.0,0.97,0.0235602094240837
+wab,Wabtec,WAB,industri,"Machinery, engines & locomotives",1,Industrials,3,0,3,supplier_only,0.0067896405312268,0.0012917803030925,0.0,0,355,8,0,7,8,1,0,0.0,0.5,2.645,0.0157068062827225
+wat,Waters Corporation,WAT,medicin,Life science tools,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0033234050866042,0.0,3,3,0,2,0,0,0,1,0.0,0.0,0.0,0.0183246073298429
+wday,Workday,WDAY,ai,AI software & productivity,1,AI & Tech,0,1,1,customer_only,0.0013253335585337,0.0018404002712842,0.0,0,355,0,60,0,0,0,1,0.0,0.0,0.0,0.0366492146596858
+wec,WEC Energy Group,WEC,energi,Utilities & power producers,1,Energy,1,0,1,supplier_only,0.0020541004300125,0.0012917803030925,0.0,0,355,18,0,16,17,1,0,1.0,0.9444444444444444,4.6,0.0785340314136125
+wfc,Wells Fargo,WFC,finans,Banks,1,Finance,0,2,2,customer_only,0.0013253335585337,0.0019406684408841,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+wm,Waste Management,WM,industri,"Water, waste & services",1,Industrials,0,1,1,customer_only,0.0013253335585337,0.0017022724509831,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0104712041884816
+wmb,Williams Companies,WMB,energi,"Pipelines, processing & refining",1,Energy,2,0,2,supplier_only,0.0025271278761461,0.0012917803030925,0.0,0,355,2,0,2,2,2,0,0.5,0.5,1.005,0.013089005235602
+wolf,Wolfspeed,WOLF,elbil,Battery cells & power chips,1,EV & Mobility,2,0,2,supplier_only,0.0020670742762598,0.0012917803030925,0.0,0,355,3,0,3,3,1,0,0.0,0.0,1.2,0.0104712041884816
+wso,Watsco,WSO,industri,Distribution & rental,1,Industrials,0,2,2,customer_only,0.0013253335585337,0.0034880170771562,0.0,4,3,0,2,0,0,0,2,0.0,0.0,0.0,0.0078534031413612
+wst,West Pharmaceutical Services,WST,medicin,CDMO & pharma manufacturing,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0023838802960319,0.0,0,355,0,5,0,0,0,1,0.0,0.0,0.0,0.0026178010471204
+wwd,Woodward,WWD,forsvar,Military platforms,1,Defense & Space,7,0,7,supplier_only,0.0116230482177764,0.0012917803030925,0.0,0,355,114,0,23,37,3,0,0.5714285714285714,0.8157894736842105,19.33,0.0235602094240837
+xel,Xcel Energy,XEL,energi,Utilities & power producers,1,Energy,3,1,4,both,0.0028124742859362,0.0017247768711228,0.0003816134825252,0,355,20,3,18,20,2,1,1.0,1.0,5.22,0.0785340314136125
+xom,ExxonMobil,XOM,energi,Oil & gas production,1,Energy,3,4,7,both,0.0039955759055466,0.0038540565395002,0.0001933968780218,0,355,7,4,5,6,2,1,1.0,0.7142857142857143,2.29,0.0209424083769633
+xyz,Block,XYZ,finans,Brokers & fintech,1,Finance,0,2,2,customer_only,0.0013253335585337,0.0015136224014828,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0183246073298429
+zbra,Zebra Technologies,ZBRA,industri,Components & automation,1,Industrials,1,1,2,both,0.0015775099659465,0.0021764344301475,4.834921950545656e-05,0,355,3,4,3,3,1,1,1.0,1.0,1.005,0.0157068062827225
+zion,Zions Bancorporation,ZION,finans,Regional banks,1,Finance,0,1,1,customer_only,0.0013253335585337,0.0020117522739181,0.0,0,355,0,63,0,0,0,1,0.0,0.0,0.0,0.0078534031413612
+zs,Zscaler,ZS,forsvar,"Identity, network & endpoint",1,Defense & Space,0,1,1,customer_only,0.0013253335585337,0.0016441020995571,0.0,0,355,0,2,0,0,0,1,0.0,0.0,0.0,0.0261780104712041
+zts,Zoetis,ZTS,medicin,Big pharma,1,Healthcare,0,1,1,customer_only,0.0013253335585337,0.0017933218648647,0.0,0,355,0,37,0,0,0,1,0.0,0.0,0.0,0.0183246073298429
