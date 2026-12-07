@@ -1,0 +1,23 @@
+check,issues_found,status,detail,action_taken
+Expected 14 columns present,0,PASS,"14 columns, 556 rows",none needed
+Missing values in `supplier_ticker`,5,ISSUE,5 of 556 rows (0.9%),flag + explicit 'NO_TICKER' label
+Missing values in `sector`,162,ISSUE,162 of 556 rows (29.1%),structural: handled via is_cross_sector flag
+Missing values in all other columns,0,PASS,12 other columns are 100% complete,none needed
+`sector` is null  <=>  supplier_sector != customer_sector,0,PASS,162 nulls = 162 cross-sector edges -> missingness is STRUCTURAL (not random),replaced 'Unknown' idea with is_cross_sector flag + 'cross_sector' label
+Leading/trailing/double whitespace,0,PASS,checked every text cell,stripped + collapsed
+IDs not lower-case / unexpected characters,0,PASS,ids must be lower-case alphanumerics,lower-cased
+Tickers with lower-case/odd characters,0,PASS,odd tickers: [],upper-cased (e.g. MOG.A is valid)
+Exact duplicate rows,0,PASS,full-row duplicates,none to drop
+"Duplicate (supplier, customer) pairs",0,PASS,same relationship listed twice,would keep first
+Self-loops (company supplies itself),0,PASS,supplier_id == customer_id,would drop
+Reciprocal edges (A->B and B->A),8,INFO,4 company pairs supply each other (creates cycles in the graph),"kept (real), flagged with is_reciprocal"
+Same company ID with conflicting name/sector/segment,0,PASS,checked across supplier AND customer roles,none needed
+Segments that belong to more than one sector,0,PASS,segment should nest inside a sector,none needed
+URLs not starting with http(s),0,PASS,,none needed
+Rows sharing the same evidence URL,248,INFO,152 repeated URLs - one filing often documents several edges (normal),kept; informational
+`source` with no year in text,6,ISSUE,1.1% of rows,"fallback: year from SEC accession number in URL, else impute + flag"
+Evidence year outside 2015..ref year,0,PASS,range 2019-2026,none needed
+`what` text too short / truncated ('...'),0,PASS,length 22-106 chars,none needed
+Repeated `what` descriptions,32,INFO,"534 unique of 556 (templated descriptions, normal)",informational
+Segments with fewer than 5 rows,8,INFO,61 segments total -> sparse for one-hot encoding,use frequency encoding for segments; keep 8-level sector one-hot
+No numeric / target column in raw data,1,BLOCKER,"no delay, lead-time, volume, $ value or disruption label",must come from SynDelay / disruption datasets; see ML-readiness section

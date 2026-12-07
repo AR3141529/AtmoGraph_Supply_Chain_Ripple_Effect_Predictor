@@ -1,0 +1,28 @@
+column,origin,type,meaning
+supplier_id,raw,text (key),Lower-case unique ID of the company that SUPPLIES (the source node of the edge).
+supplier_ticker,raw,text,Stock ticker of the supplier. Missing only for private companies (SpaceX).
+supplier_name,raw,text,Display name of the supplier.
+customer_id,raw,text (key),Lower-case unique ID of the company that BUYS (the target node of the edge).
+customer_ticker,raw,text,Stock ticker of the customer.
+customer_name,raw,text,Display name of the customer.
+sector,raw,categorical,"Shared sector of both companies. Filled ONLY when supplier_sector == customer_sector; empty means the edge is cross-sector (structural missing, not an error)."
+supplier_segment,raw,categorical (54 levels),Finer industry segment of the supplier (nested inside supplier_sector).
+customer_segment,raw,categorical (58 levels),Finer industry segment of the customer.
+supplier_sector,raw,categorical (8 levels),Broad sector of the supplier.
+customer_sector,raw,categorical (8 levels),Broad sector of the customer.
+what,raw,free text,One-line description of what is supplied.
+source,raw,free text,"Evidence document name + date (10-K, 8-K, press release, case study ...)."
+url,raw,text (URL),Link to the evidence document.
+is_cross_sector,derived,binary,1 if supplier_sector != customer_sector (replaces the misleading 'Unknown' sector).
+shared_sector,derived,categorical,`sector` with missing replaced by 'cross_sector'.
+supplier_has_ticker / customer_has_ticker,derived,binary,0 for private / unlisted companies.
+is_reciprocal,derived,binary,1 if the reverse edge (customer -> supplier) also exists.
+same_segment,derived,binary,1 if supplier_segment == customer_segment.
+source_type,derived,categorical,sec_10k / sec_8k / press_release / case_study / other_publication ...
+is_primary_filing,derived,binary,1 if the evidence is an SEC filing (strongest evidence quality).
+evidence_year,derived,numeric,"Year of the evidence (from `source`, else from the SEC accession number in `url`)."
+evidence_year_origin,derived,categorical,source_text / sec_accession / missing - where evidence_year came from.
+url_domain,derived,categorical,Domain of the evidence URL.
+relationship_type,derived,categorical,"Rule-based class of the supply relationship, extracted from `what`."
+mentions_number,derived,binary,"1 if the `what` text mentions a quantity (MW, millions, counts)."
+capacity_mw,derived,numeric,Megawatts mentioned in `what` (power deals only).
