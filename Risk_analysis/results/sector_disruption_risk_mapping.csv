@@ -1,0 +1,9 @@
+sector,mean_p_high_risk,source
+Healthcare,0.2787601265094976,mapped from Pharmaceuticals
+AI & Tech,0.25215962308059586,mapped from Electronics
+Energy,0.26440748678215975,overall average (no mapped industry)
+Raw Materials,0.26440748678215975,overall average (no mapped industry)
+EV & Mobility,0.261676038933043,mapped from Automotive
+Finance,0.26440748678215975,overall average (no mapped industry)
+Industrials,0.2294444258332396,mapped from Consumer Goods
+Defense & Space,0.2999972195544227,mapped from Aerospace

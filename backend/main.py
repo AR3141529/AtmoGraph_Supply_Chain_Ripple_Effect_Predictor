@@ -1,3 +1,5 @@
+from risk_routes import router as risk_router
+from graph_routes import router as graph_router
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi import FastAPI
 import pandas as pd
@@ -15,6 +17,8 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+app.include_router(risk_router)
+app.include_router(graph_router)
 DATASET_PATH = (
     Path(__file__).resolve().parent.parent
     / "data"

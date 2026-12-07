@@ -1,0 +1,26 @@
+rank,node_id,company,sector,n_suppliers,n_customers,downstream_reach,upstream_reach,pagerank,betweenness,criticality_expected_hits,p_cascade_ge5,cascade_p95,exposure_expected_upstream_hits,sector_disruption_risk,risk_score,risk_tier
+1,boeing,Boeing,Defense & Space,15,2,75,32,0.0076,0.0114,1.636,0.093,9.0,6.328,0.3,91.8586,Critical
+2,rtx,RTX,Defense & Space,9,2,77,22,0.0018,0.0029,1.117,0.042,4.0,3.303,0.3,86.3874,Critical
+3,mrcy,Mercury Systems,Defense & Space,2,4,80,9,0.0022,0.0011,2.087,0.088,6.05,1.183,0.3,84.699,Critical
+4,noc,Northrop Grumman,Defense & Space,6,2,77,17,0.0018,0.0007,1.167,0.053,5.0,2.244,0.3,84.4764,Critical
+5,amzn,Amazon,AI & Tech,21,27,62,59,0.0304,0.0214,8.904,0.931,15.0,8.127,0.2522,83.8613,Critical
+6,gsat,Globalstar,Defense & Space,2,2,65,2,0.0028,0.0009,3.745,0.341,14.0,0.604,0.3,83.6649,Critical
+7,msft,Microsoft,AI & Tech,16,15,17,45,0.0137,0.0043,4.145,0.403,7.0,6.123,0.2522,81.7539,Critical
+8,googl,Alphabet,AI & Tech,14,15,17,79,0.0171,0.0081,3.993,0.378,7.0,6.145,0.2522,81.6558,Critical
+9,ge,GE Aerospace,Defense & Space,4,3,78,4,0.0027,0.0,1.432,0.074,6.0,1.13,0.3,81.4529,Critical
+10,veev,Veeva Systems,Healthcare,2,2,9,62,0.0032,0.0028,0.773,0.017,3.0,3.566,0.2788,80.7068,Critical
+11,tmo,Thermo Fisher Scientific,Healthcare,1,4,12,35,0.0074,0.0024,1.589,0.062,5.0,1.127,0.2788,80.0654,Critical
+12,lly,Eli Lilly,Healthcare,2,3,7,64,0.002,0.002,1.31,0.02,4.0,1.361,0.2788,78.233,Critical
+13,nvda,Nvidia,AI & Tech,6,18,110,7,0.0205,0.0035,11.567,0.868,23.0,1.681,0.2522,77.199,Critical
+14,aapl,Apple,AI & Tech,12,2,19,17,0.0029,0.0018,1.835,0.201,7.0,3.733,0.2522,76.6885,Critical
+15,ldos,Leidos,Defense & Space,2,1,2,84,0.0027,0.0011,0.398,0.0,2.0,3.805,0.3,76.5969,Critical
+16,irdm,Iridium Communications,Defense & Space,1,4,100,1,0.0057,0.0002,2.674,0.16,11.05,0.314,0.3,76.5052,Critical
+17,intc,Intel,AI & Tech,6,3,77,7,0.0037,0.0028,4.403,0.347,15.0,1.696,0.2522,75.9686,Critical
+18,cor,Cencora,Healthcare,9,1,2,83,0.002,0.0011,0.42,0.0,2.0,3.612,0.2788,74.2932,Critical
+19,rddt,Reddit,AI & Tech,2,1,17,79,0.0025,0.0043,1.393,0.145,6.0,4.488,0.2522,74.0183,Critical
+20,lhx,L3Harris,Defense & Space,4,1,78,14,0.0015,0.0012,0.483,0.016,2.0,1.717,0.3,73.5079,Critical
+21,ups,United Parcel Service,Industrials,2,3,66,33,0.0057,0.0095,3.597,0.279,13.0,2.105,0.2294,73.4162,Critical
+22,pfe,Pfizer,Healthcare,1,4,8,36,0.0031,0.0015,1.511,0.023,4.0,0.505,0.2788,73.4031,Critical
+23,mck,McKesson,Healthcare,8,1,2,78,0.002,0.0006,0.413,0.0,2.0,3.168,0.2788,73.3312,Critical
+24,cvx,Chevron,Energy,4,1,18,11,0.002,0.0012,1.209,0.15,6.05,1.452,0.2644,73.2853,Critical
+25,vsat,Viasat,Defense & Space,1,3,78,1,0.0021,0.0001,1.566,0.065,5.05,0.293,0.3,71.7997,Critical
